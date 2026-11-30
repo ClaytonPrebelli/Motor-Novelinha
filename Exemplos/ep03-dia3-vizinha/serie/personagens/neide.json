@@ -1,0 +1,14 @@
+{
+  "nome": "Dona Neide",
+  "papel": "vilã",
+  "descricao": "Vizinha invejosa. Vive no celular, fotografa tudo e tenta roubar as ideias da Jé.",
+  "corpo": "adulto",
+  "pele": "#d4a182",
+  "cabelo": { "estilo": "coque-lado", "cor": "#4b3b52" },
+  "oculos": { "cor": "#e8323c" },
+  "brinco": "#ffffff",
+  "roupa": { "tipo": "camisa", "cor": "#9b2c6b", "estampa": { "tipo": "bolinhas", "cor": "#f28bb8" } },
+  "calca": "#2a2a38",
+  "sapato": { "cor": "#7a2230", "solado": null },
+  "voz": { "gratis": "pf_dora", "tom": 0.9, "velocidade": 1.05, "elevenlabs": "oi8rgjIfLgJRsQ6rbZh3" }
+}

@@ -1,0 +1,24 @@
+{
+  "dia": 2,
+  "estilo": "cleitinho-suave",
+  "titulo": "O chiado disfarçado",
+  "caixaAnterior": 132,
+  "caixa": 432,
+  "progresso": 0,
+  "voto": {
+    "a": "ARRUMAR",
+    "b": "TROCAR"
+  },
+  "trilha": true,
+  "ganhos": {
+    "l04": 1.5,
+    "l05": 1.5
+  },
+  "sons": [
+    ["pop", 0.2, 0.8],
+    ["whoosh", "l04", 0.6],
+    ["moedas", "l02+0.3", 0.7],
+    ["moedas", "l06+0.4", 0.8],
+    ["pop", "l08", 0.8]
+  ]
+}

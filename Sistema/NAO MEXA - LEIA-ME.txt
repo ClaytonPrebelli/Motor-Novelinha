@@ -1,0 +1,6 @@
+﻿Esta pasta e o motor do kit (programas e estilos).
+
+Nao mova, nao renomeie e nao apague nada aqui dentro.
+Quem mexe aqui e o Claude, e so quando voce pedir.
+
+Se algo der errado, escreva no Claude: deu erro.

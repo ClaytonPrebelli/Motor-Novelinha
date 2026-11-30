@@ -1,0 +1,66 @@
+MOTOR CRIATIVO - COMECE AQUI
+============================
+
+Esta pasta e o motor criativo com todas as instrucoes para a sua IA
+criar videos animados: bicho em 3D, desenho, historia, curiosidade,
+humor, serie com voto, no estilo que voce quiser, ou igual a um video
+que voce mandar.
+
+Sao so 3 passos. O passo a passo com figuras esta na aula do Dia 1.
+
+1) ABRA ESTA PASTA NO CLAUDE (o recomendado; outra IA: veja
+   "USAR OUTRA IA" mais abaixo)
+   Instale o app do Claude (claude.com/download) e entre na sua conta.
+   No app, clique em "Code" e escolha ESTA pasta (a que tem este
+   arquivo dentro).
+
+2) ESCREVA "OI"
+   A IA confere o seu computador e instala sozinha o que falta
+   (de 10 a 30 minutos, so na primeira vez).
+   Se ela pedir permissao para rodar algo, clique em "Permitir".
+   Se o Windows pedir permissao (Microsoft Visual C++), clique em "Sim".
+
+3) CONTE A SUA IDEIA (OU MANDE UM VIDEO DE MODELO)
+   "Quero fazer um video: voce e um cavalo"     (bicho em 3D)
+   "Faz uma curiosidade sobre polvos em desenho" (desenho)
+   "Quero criar minha serie"                    (serie com voto)
+   "Quero fazer igual a esse" + o link do video  (referencia)
+   Voce aprova cada etapa: roteiro, visual e video pronto.
+
+O QUE TEM AQUI
+   Meus Videos  -> os videos que voce fizer ficam aqui
+   Exemplos     -> videos prontos para ver e copiar: gamba e traira
+                   (3D), dois episodios de serie e uma curiosidade
+                   (desenho)
+   Meu Canal    -> nome, jeito de falar e regras do seu canal
+   Minha Serie  -> estilo e personagens dos seus desenhos
+   Referencias  -> os videos de modelo que a IA estudou
+   Aulas        -> as aulas em texto
+   Sistema      -> o motor. NAO MEXA NESSA PASTA.
+   CLAUDE.md, AGENTS.md, GEMINI.md e .claude -> instrucoes que a IA
+                   le. NAO APAGUE.
+
+USAR OUTRA IA
+   O melhor resultado e no Claude Code com o modelo Opus. Tambem
+   testamos no Antigravity e no OpenCode, com DeepSeek e GLM. Em
+   qualquer uma: abra ESTA pasta nela e escreva:
+   "leia o AGENTS.md desta pasta e siga as instrucoes"
+
+TROCANDO DE COMPUTADOR
+   Clone este repositorio, abra a pasta clonada na IA e escreva:
+   "leia o arquivo"
+   A IA le RESTAURAR.md e instala sozinha o Node, as bibliotecas,
+   o navegador de render, o reconhecimento de voz e a voz gratis.
+   Precisa de internet e uns 6 GB livres. Nao apague Meus Videos,
+   Minha Serie, Meu Canal, Exemplos, Aulas nem a pasta .claude.
+
+VOZ
+   A voz gratis ja vem. Para uma voz mais natural, use a ElevenLabs
+   (paga, opcional): diga "quero usar a ElevenLabs" e a IA te guia.
+
+VOCE VAI PRECISAR DE
+   - Computador com Windows 10 ou 11 e internet
+   - Uma IA que abre pastas (recomendado: Claude, plano Pro)
+   - Uns 6 GB livres no disco
+
+Deu erro? Escreva para a IA: deu erro (e cole a mensagem).

@@ -1,0 +1,11 @@
+{
+  "nome": "Sofia",
+  "papel": "filha",
+  "descricao": "11 anos, quase 12. Sente falta do pai e chama ele para a festa.",
+  "corpo": "crianca",
+  "pele": "#d49a79",
+  "cabelo": { "estilo": "chiquinhas", "cor": "#2b1c17", "laco": "#f472b6" },
+  "roupa": { "tipo": "vestido", "cor": "#a855f7", "emblema": "★" },
+  "sapato": { "cor": "#ec4899", "solado": null },
+  "voz": { "gratis": "pf_dora", "tom": 1.3, "velocidade": 1.1, "elevenlabs": "lWq4KDY8znfkV0DrK8Vb" }
+}

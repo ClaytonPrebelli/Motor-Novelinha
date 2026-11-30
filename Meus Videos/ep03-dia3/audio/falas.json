@@ -1,0 +1,167 @@
+{
+ "duracao": 80.14,
+ "origem": "gravação do aluno; tempos: Whisper (205 de 234 palavras ouvidas; o resto entre as vizinhas)",
+ "falas": [
+  {
+   "id": "l01",
+   "quem": "narrador",
+   "texto": "Vocês votaram B e Cleitinho trocou o cabo por setenta reais.",
+   "t0": 0,
+   "t1": 3.36
+  },
+  {
+   "id": "l02",
+   "quem": "narrador",
+   "texto": "Os comentários e interações somaram noventa e dois reais.",
+   "t0": 3.86,
+   "t1": 6.46
+  },
+  {
+   "id": "l03",
+   "quem": "narrador",
+   "texto": "A caixa foi a quinhentos e vinte e quatro. Saíram setenta do cabo e sobraram quatrocentos e cinquenta e quatro.",
+   "t0": 7,
+   "t1": 12.6
+  },
+  {
+   "id": "l04",
+   "quem": "narrador",
+   "texto": "No sábado, o bar do Arnaldo estava cheio.",
+   "t0": 12.74,
+   "t1": 14.98
+  },
+  {
+   "id": "l05",
+   "quem": "narrador",
+   "texto": "O som saiu limpo e o cachê do Seu Arnaldo entrou.",
+   "t0": 15.3,
+   "t1": 17.56
+  },
+  {
+   "id": "l06",
+   "quem": "narrador",
+   "texto": "Trezentos reais a mais. Caixa em setecentos e cinquenta e quatro.",
+   "t0": 17.56,
+   "t1": 21.7
+  },
+  {
+   "id": "l07",
+   "quem": "cleitinho",
+   "texto": "Finalmente. Nem precisei esconder o violão no playback.",
+   "t0": 21.84,
+   "t1": 24.8
+  },
+  {
+   "id": "l08",
+   "quem": "narrador",
+   "texto": "O Arnaldo chamou o Cleitinho no canto e estendeu um papel.",
+   "t0": 25.22,
+   "t1": 27.62
+  },
+  {
+   "id": "l09",
+   "quem": "arnaldo",
+   "texto": "Toca todo sábado aqui. Trezentos por show. Com exclusividade.",
+   "t0": 27.62,
+   "t1": 32.18
+  },
+  {
+   "id": "l10",
+   "quem": "narrador",
+   "texto": "Aí o Beto chega com outro papel na mão.",
+   "t0": 32.44,
+   "t1": 34.4
+  },
+  {
+   "id": "l11",
+   "quem": "beto",
+   "texto": "Eu te dei o primeiro palco. Todo sábado comigo, sem exclusividade.",
+   "t0": 34.58,
+   "t1": 38.28
+  },
+  {
+   "id": "l12",
+   "quem": "narrador",
+   "texto": "Os dois são irmãos. Não se falam faz anos.",
+   "t0": 38.62,
+   "t1": 40.98
+  },
+  {
+   "id": "l13",
+   "quem": "cleitinho",
+   "texto": "Eu só queria tocar. Agora virei o meio do conflito.",
+   "t0": 41.34,
+   "t1": 44.58
+  },
+  {
+   "id": "l14",
+   "quem": "narrador",
+   "texto": "O Arnaldo quer fechar exclusivo. O Beto quer sábado fixo e livre.",
+   "t0": 44.8,
+   "t1": 48.48
+  },
+  {
+   "id": "l15",
+   "quem": "narrador",
+   "texto": "A promessa da série é tocar em dez bares em trinta dias.",
+   "t0": 48.84,
+   "t1": 51.66
+  },
+  {
+   "id": "l16",
+   "quem": "narrador",
+   "texto": "Exclusividade dá cachê garantido, mas fecha as outras portas.",
+   "t0": 52.12,
+   "t1": 55.12
+  },
+  {
+   "id": "l17",
+   "quem": "narrador",
+   "texto": "Sem exclusividade, ele segue correndo atrás dos dez bares.",
+   "t0": 55.12,
+   "t1": 58.4
+  },
+  {
+   "id": "l18",
+   "quem": "narrador",
+   "texto": "Como fica no Dia quatro?",
+   "t0": 58.78,
+   "t1": 59.91
+  },
+  {
+   "id": "l19",
+   "quem": "narrador",
+   "texto": "A: fechar com o Arnaldo. Cachê garantido, um bar fixo, exclusividade.",
+   "t0": 60.18,
+   "t1": 64.4
+  },
+  {
+   "id": "l20",
+   "quem": "narrador",
+   "texto": "B: fechar com o Beto. Todo sábado fixo, um bar fixo na mão, sem exclusividade e outros bares livres.",
+   "t0": 64.78,
+   "t1": 71.1
+  },
+  {
+   "id": "l21",
+   "quem": "cleitinho",
+   "texto": "Você decide. Comenta A ou B.",
+   "t0": 71.44,
+   "t1": 74.1
+  },
+  {
+   "id": "l22",
+   "quem": "narrador",
+   "texto": "Curtidas, comentários e compartilhamentos somam na caixinha fictícia.",
+   "t0": 74.38,
+   "t1": 77.94
+  },
+  {
+   "id": "l23",
+   "quem": "narrador",
+   "texto": "O dinheiro da série é fictício.",
+   "t0": 78.26,
+   "t1": 79.8
+  }
+ ]
+}

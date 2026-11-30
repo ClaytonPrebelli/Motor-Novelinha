@@ -1,0 +1,27 @@
+# Perrengues do Cleitinho, Dia 4. Uma fala por linha, "quem: texto" (quem = narrador ou id do personagem).
+narrador: Vocês votaram B e Cleitinho fechou com o Beto, do bar da esquina.
+narrador: Um bar fixo na mão. Os comentários somaram oitenta e três reais.
+narrador: Caixa em oitocentos e trinta e sete.
+narrador: No sábado, Cleitinho chegou cedo e testou a mesa de som.
+cleitinho: Um canal falha e o botão não responde. Melhor fazer manutenção.
+cleitinho: O cabo era novo. O problema não era ele.
+narrador: Aí ele viu um papel colado na mesa.
+narrador: Aviso de aluguel atrasado. O Bar do Beto fecha na segunda.
+beto: Eu escondi. Não queria que a dívida entrasse na sua escolha.
+narrador: A virada: o dono do imóvel é o Seu Arnaldo.
+arnaldo: Se o bar fechar, o espaço volta pra mim.
+arnaldo: Vem comigo. Eu perdoo o aluguel e cuido da mesa. Só pede exclusividade.
+narrador: Cleitinho chamou o Beto pra conversar.
+cleitinho: Beto, que tal um evento com portaria? A entrada ajuda o aluguel e a manutenção.
+beto: Portaria? Aqui nunca cobramos entrada.
+cleitinho: Então esse evento pode ser o primeiro.
+narrador: A decisão moral está na mesa.
+narrador: Ir com o Sr. Arnaldo é caminho curto, mas fecha os outros bares.
+narrador: Propor o evento ao Beto é caminho longo, mas mantém a liberdade e pode salvar o bar.
+narrador: A caixa de vocês continua intacta por enquanto.
+narrador: Como fica no Dia cinco?
+narrador: A: ir com o Sr. Arnaldo. Aluguel perdoado, mesa cuidada, exclusividade fechada.
+narrador: B: propor o evento ao Beto com portaria pra levantar dinheiro e ajudar o aluguel.
+cleitinho: Você decide. Comenta A ou B.
+narrador: Curtidas, comentários e compartilhamentos somam na caixinha fictícia.
+narrador: O dinheiro da série é fictício.

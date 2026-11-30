@@ -1,0 +1,15 @@
+{
+  "nome": "Seu Beto",
+  "papel": "coadjuvante",
+  "descricao": "Dono do bar da esquina. Irmão do Seu Arnaldo, que é dono do imóvel. Deu o primeiro palco a Cleitinho e quer todo sábado fixo no bar dele, sem exclusividade. Escondeu o aluguel atrasado para não influenciar a escolha do Dia 3.",
+  "corpo": "adulto",
+  "porte": 1.05,
+  "altura": 1.0,
+  "pele": "#c98f63",
+  "bochecha": false,
+  "cabelo": { "estilo": "careca", "cor": "#1d1a24" },
+  "roupa": { "tipo": "camisa", "cor": "#166534", "avental": "#15803d", "emblema": "B" },
+  "calca": "#1f2937",
+  "sapato": { "cor": "#111827", "solado": "#0f172a" },
+  "voz": { "gratis": "pm_alex", "tom": 0.92, "velocidade": 1.05, "elevenlabs": "" }
+}

@@ -1,0 +1,14 @@
+{
+  "nome": "Jé",
+  "papel": "protagonista",
+  "descricao": "Jéssica, mãe do Davi. Cozinha muito bem e quer abrir uma marmitaria em 30 dias, começando do zero.",
+  "corpo": "adulto",
+  "pele": "#8a5a3c",
+  "cabelo": { "estilo": "coque", "cor": "#1d1a24" },
+  "acessorio": { "tipo": "faixa", "cor": "#ffd23a" },
+  "brinco": "#f7c531",
+  "roupa": { "tipo": "camisa", "cor": "#f39a3d", "alcas": "#1f8f74", "avental": "#2fae8f", "emblema": "J" },
+  "calca": "#2f4f8f",
+  "sapato": { "cor": "#ffffff", "solado": "#e8323c" },
+  "voz": { "gratis": "pf_dora", "tom": 1.0, "velocidade": 1.1, "elevenlabs": "lWq4KDY8znfkV0DrK8Vb" }
+}

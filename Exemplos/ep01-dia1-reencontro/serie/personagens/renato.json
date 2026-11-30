@@ -1,0 +1,32 @@
+{
+  "nome": "Renato",
+  "papel": "protagonista",
+  "descricao": "35 anos, largado numa kitnet depois do divórcio. Tem 30 dias para mudar de aparência e de vida antes da festa de 12 anos da filha.",
+  "corpo": "adulto",
+  "pele": "#c68b65",
+  "olheira": true,
+  "cabelo": { "estilo": "baguncado", "cor": "#1c1926" },
+  "barba": { "tipo": "cheia", "cor": "#272330" },
+  "roupa": { "tipo": "camisa", "cor": "#94a3b8", "manchas": true, "numero": "10" },
+  "calca": "#475569",
+  "bermuda": true,
+  "sapato": { "tipo": "chinelo", "cor": "#2563eb" },
+  "variantes": {
+    "arrumado": {
+      "olheira": false,
+      "cabelo": { "estilo": "degrade" },
+      "barba": { "tipo": "rente", "cor": "#1f2937" },
+      "roupa": { "tipo": "polo", "cor": "#0f766e", "gola": "#14b8a6", "manchas": false, "numero": null },
+      "calca": "#1e293b", "bermuda": false,
+      "sapato": { "tipo": "tenis", "cor": "#ffffff", "solado": "#1e293b" }
+    },
+    "trampo": {
+      "roupa": { "cor": "#f59e0b", "manchas": false, "numero": null },
+      "calca": "#334155", "bermuda": false,
+      "sapato": { "tipo": "tenis", "cor": "#ffffff", "solado": "#1e293b" },
+      "acessorio": { "tipo": "bone", "cor": "#ef4444" },
+      "costas": { "tipo": "mochila", "cor": "#ef4444", "texto": "ENTREGA" }
+    }
+  },
+  "voz": { "gratis": "pm_santa", "tom": 1.0, "velocidade": 1.05, "elevenlabs": "liAlPCvGDJ0qsfPupueo" }
+}

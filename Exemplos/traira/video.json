@@ -1,0 +1,101 @@
+{
+  "estilo": "bicho",
+  "titulo": "Você é uma traíra",
+  "bicho": "traira",
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "texto": "Você é uma traíra",
+      "destaque": "traíra",
+      "acao": "encarando"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "E faz tudo",
+      "texto": "Tudo pelas costas",
+      "destaque": "costas",
+      "acao": "costas"
+    },
+    {
+      "tipo": "objeto",
+      "comeca": "Vive arreganhando",
+      "etiqueta": "Boca",
+      "texto": "Dentes pontiagudos",
+      "destaque": "pontiagudos",
+      "acao": "boca"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "Fazendo cara",
+      "texto": "Cara de inocente",
+      "destaque": "inocente",
+      "acao": "inocente"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "Mas na verdade",
+      "texto": "Caçadora de tocaia",
+      "destaque": "tocaia",
+      "acao": "espreita"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "Passa o dia",
+      "texto": "Modo galho",
+      "destaque": "galho",
+      "acao": "parada"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "Só esperando",
+      "texto": "Esperando a vítima",
+      "destaque": "vítima",
+      "acao": "presa"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "Aí nhac",
+      "texto": "Engole inteiro",
+      "destaque": "inteiro",
+      "acao": "bote",
+      "quadroBote": 10
+    },
+    {
+      "tipo": "objeto",
+      "comeca": "E quando a",
+      "etiqueta": "Lagoa quase sem oxigênio",
+      "texto": "Geral surta",
+      "destaque": "surta",
+      "acao": "hipoxia"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "Você respira fundo",
+      "texto": "Respira fundo",
+      "destaque": "fundo",
+      "acao": "zen"
+    },
+    {
+      "tipo": "objeto",
+      "comeca": "igual quem conta",
+      "etiqueta": "Coração",
+      "texto": "Desacelera",
+      "destaque": "Desacelera",
+      "acao": "coracao"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "Isso não é",
+      "texto": "É estratégia",
+      "destaque": "estratégia",
+      "acao": "encarando"
+    },
+    {
+      "tipo": "final",
+      "comeca": "Não seja uma",
+      "texto": "Siga o perfil",
+      "destaque": "perfil",
+      "acao": "sorriso"
+    }
+  ]
+}

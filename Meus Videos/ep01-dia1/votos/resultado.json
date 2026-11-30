@@ -1,0 +1,70 @@
+{
+  "episodio": "Meus Videos/ep01-dia1",
+  "contadoEm": "2026-11-26T13:01:29.175Z",
+  "fonte": "comentarios.txt colado",
+  "fontes": {
+    "comentarios": "comentarios.txt colado",
+    "metricas": "informadas"
+  },
+  "avisos": [],
+  "metricasApi": null,
+  "voto": {
+    "a": {
+      "nome": "ACEITA",
+      "votos": 8,
+      "contas": 3
+    },
+    "b": {
+      "nome": "NEGOCIA",
+      "votos": 0,
+      "contas": 0
+    },
+    "comAsDuas": 1,
+    "vencedor": "ACEITA"
+  },
+  "extrato": {
+    "anterior": 0,
+    "linhas": [
+      {
+        "rotulo": "13 CURTIU",
+        "acao": "curtiu",
+        "quantidade": 13,
+        "valor": 1,
+        "subtotal": 13
+      },
+      {
+        "rotulo": "17 COMENTOU",
+        "acao": "comentou",
+        "quantidade": 17,
+        "valor": 2,
+        "subtotal": 34
+      },
+      {
+        "rotulo": "3 SALVOU",
+        "acao": "salvou",
+        "quantidade": 3,
+        "valor": 5,
+        "subtotal": 15
+      },
+      {
+        "rotulo": "7 COMPARTILHOU",
+        "acao": "compartilhou",
+        "quantidade": 7,
+        "valor": 10,
+        "subtotal": 70
+      }
+    ],
+    "total": 132,
+    "metricas": {
+      "curtiu": 13,
+      "comentou": 17,
+      "salvou": 3,
+      "compartilhou": 7
+    }
+  },
+  "proximoEpisodio": {
+    "dia": 2,
+    "caixaAnterior": 0,
+    "caixa": 132
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "chapado-cleitinho",
+  "titulo": "cartoon chapado do Cleitinho",
+  "base": "chapado",
+  "rosto": [138, 128],
+  "cabeca": 1,
+  "sobrancelha": 9,
+  "bochecha": true,
+  "hud": "pilulas",
+  "fundoLook": ["azulejo", {}]
+}

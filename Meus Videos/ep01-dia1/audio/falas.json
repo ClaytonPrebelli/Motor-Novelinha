@@ -1,0 +1,104 @@
+{
+ "duracao": 43.1,
+ "origem": "gravação do aluno; tempos: Whisper (128 de 138 palavras ouvidas; o resto entre as vizinhas)",
+ "falas": [
+  {
+   "id": "l01",
+   "quem": "narrador",
+   "texto": "Cleitinho toca em dois bares por mês e quer chegar a dez em trinta dias.",
+   "t0": 0,
+   "t1": 3.9
+  },
+  {
+   "id": "l02",
+   "quem": "narrador",
+   "texto": "Hoje começa o desafio. O caixa abre em zero.",
+   "t0": 4.3,
+   "t1": 7.38
+  },
+  {
+   "id": "l03",
+   "quem": "narrador",
+   "texto": "O dono do bar da esquina chamou ele pra tocar na sexta.",
+   "t0": 7.88,
+   "t1": 10.26
+  },
+  {
+   "id": "l04",
+   "quem": "narrador",
+   "texto": "Trezentos reais por show. É o cachê dele agora.",
+   "t0": 10.47,
+   "t1": 13.1
+  },
+  {
+   "id": "l05",
+   "quem": "narrador",
+   "texto": "O problema é que a sexta está cheia e o cabo do violão já chiou ontem.",
+   "t0": 13.56,
+   "t1": 17.54
+  },
+  {
+   "id": "l06",
+   "quem": "narrador",
+   "texto": "Cada curtida e cada comentário entram como caixinha de mentira no caixa.",
+   "t0": 17.88,
+   "t1": 21.76
+  },
+  {
+   "id": "l07",
+   "quem": "cleitinho",
+   "texto": "Se o playback falhar, ninguém ouve o violão.",
+   "t0": 21.98,
+   "t1": 24.82
+  },
+  {
+   "id": "l08",
+   "quem": "narrador",
+   "texto": "Ele pode aceitar e garantir o show de trezentos.",
+   "t0": 25.14,
+   "t1": 27.64
+  },
+  {
+   "id": "l09",
+   "quem": "narrador",
+   "texto": "A: aceita. Toca hoje, leva o cachê e chega em casa tarde.",
+   "t0": 27.64,
+   "t1": 31.48
+  },
+  {
+   "id": "l10",
+   "quem": "narrador",
+   "texto": "B: pede quinhentos. Se o dono dissim, o show some.",
+   "t0": 31.48,
+   "t1": 34.99
+  },
+  {
+   "id": "l11",
+   "quem": "narrador",
+   "texto": "Como fica no Dia dois?",
+   "t0": 35.22,
+   "t1": 36.26
+  },
+  {
+   "id": "l12",
+   "quem": "narrador",
+   "texto": "Comenta A ou B.",
+   "t0": 36.66,
+   "t1": 37.86
+  },
+  {
+   "id": "l13",
+   "quem": "narrador",
+   "texto": "Marca aquele músico que você conhece.",
+   "t0": 38.12,
+   "t1": 39.8
+  },
+  {
+   "id": "l14",
+   "quem": "narrador",
+   "texto": "O dinheiro da série é fictício. É só placar de apoio.",
+   "t0": 40.02,
+   "t1": 42.8
+  }
+ ]
+}

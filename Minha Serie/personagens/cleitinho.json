@@ -1,0 +1,18 @@
+{
+  "nome": "Cleitinho",
+  "papel": "protagonista",
+  "descricao": "Cantor de bar baseado no Clayton Prebelli. Rosto oval levemente alongado, pele clara a media com subtom quente, cabelo escuro curto e espetado para cima, sobrancelhas escuras horizontais, olhos castanhos escuros de formato amendoado, nariz de dorso reto e ponta arredondada, boca larga com sorriso amplo mostrando os dentes superiores. Sem barba nem bigode. Usa anel no dedo anelar da mao direita, alianca no dedo anelar da mao esquerda e relogio preto no pulso esquerdo. Toca violao ou guitarra com playback.",
+  "corpo": "adulto",
+  "porte": 1.0,
+  "altura": 1.0,
+  "pele": "#e3b894",
+  "bochecha": true,
+  "cilios": false,
+  "sardas": false,
+  "cabelo": { "estilo": "espetado", "cor": "#171419" },
+  "relogio": "#0f0f12",
+  "roupa": { "tipo": "camisa", "cor": "#1d4ed8", "manga": "curta" },
+  "calca": "#2b3a55",
+  "sapato": { "cor": "#1f2937", "solado": "#111827" },
+  "voz": { "gratis": "pm_santa", "tom": 1.0, "velocidade": 1.1, "elevenlabs": "" }
+}

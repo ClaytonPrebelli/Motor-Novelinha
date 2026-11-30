@@ -1,0 +1,104 @@
+{
+ "duracao": 47.75,
+ "origem": "ElevenLabs (vozes do Fogão da Jé), tempos por palavra do alinhamento da ElevenLabs",
+ "falas": [
+  {
+   "id": "l01",
+   "quem": "narrador",
+   "texto": "Jéssica começou seu sonho, mas a vizinha invejosa roubou sua ideia.",
+   "t0": 0.04,
+   "t1": 3.36
+  },
+  {
+   "id": "l02",
+   "quem": "narrador",
+   "texto": "Ontem vocês escolheram cozinha, com seguidora comentando sete vezes!",
+   "t0": 3.4,
+   "t1": 6.93
+  },
+  {
+   "id": "l03",
+   "quem": "narrador",
+   "texto": "Ela limpou tudo, e o pote subiu pra dezenove e vinte e cinco.",
+   "t0": 6.97,
+   "t1": 10.48
+  },
+  {
+   "id": "l04",
+   "quem": "narrador",
+   "texto": "Só cem marmitex custam quarenta e dois e setenta e cinco.",
+   "t0": 10.52,
+   "t1": 13.24
+  },
+  {
+   "id": "l05",
+   "quem": "narrador",
+   "texto": "Sem dinheiro pras compras, ela só deixou o cardápio pronto no portão.",
+   "t0": 13.28,
+   "t1": 16.39
+  },
+  {
+   "id": "l06",
+   "quem": "narrador",
+   "texto": "Aí a Dona Neide fotografou tudo e correu pra obra antes dela.",
+   "t0": 16.43,
+   "t1": 19.99
+  },
+  {
+   "id": "l07",
+   "quem": "neide",
+   "texto": "Com dezenove reais no pote, Jé? A obra agora é minha!",
+   "t0": 20.07,
+   "t1": 23.55
+  },
+  {
+   "id": "l08",
+   "quem": "davi",
+   "texto": "Mãe, ela vai ficar com tudo?",
+   "t0": 23.63,
+   "t1": 25.19
+  },
+  {
+   "id": "l09",
+   "quem": "je",
+   "texto": "Não! Se quem tá assistindo ajudar agora!",
+   "t0": 25.29,
+   "t1": 28.1
+  },
+  {
+   "id": "l10",
+   "quem": "narrador",
+   "texto": "Regra nova: seguiu dá um real, salvou dois e cinquenta, e compartilhou três reais!",
+   "t0": 28.22,
+   "t1": 32.92
+  },
+  {
+   "id": "l11",
+   "quem": "narrador",
+   "texto": "Como a Jé vira no Dia quatro?",
+   "t0": 33.02,
+   "t1": 34.8
+  },
+  {
+   "id": "l12",
+   "quem": "narrador",
+   "texto": "Sinal: pedir metade adiantado pro mestre. Compra tudo hoje, ou leva um não.",
+   "t0": 34.9,
+   "t1": 38.96
+  },
+  {
+   "id": "l13",
+   "quem": "narrador",
+   "texto": "Fiado: pegar embalagem e comida fiado na venda. Cozinha já, mas endivida.",
+   "t0": 39.06,
+   "t1": 43.79
+  },
+  {
+   "id": "l14",
+   "quem": "narrador",
+   "texto": "Comenta sinal ou fiado e manda pra quem odeia inveja!",
+   "t0": 43.89,
+   "t1": 47.5
+  }
+ ]
+}

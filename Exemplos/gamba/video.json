@@ -1,0 +1,131 @@
+{
+  "estilo": "bicho",
+  "titulo": "Você é um gambá",
+  "bicho": "gamba",
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "texto": "Gambá fedido",
+      "destaque": "fedido",
+      "acao": "fedido"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "Mas pelo menos",
+      "texto": "Amigável",
+      "destaque": "Amigável",
+      "acao": "amigavel"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "Seu mecanismo",
+      "texto": "Defesa",
+      "destaque": "Defesa",
+      "acao": "ameaca"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "pum",
+      "texto": "Pum",
+      "destaque": "Pum",
+      "acao": "pum",
+      "quadros": {
+        "pum": 13
+      }
+    },
+    {
+      "tipo": "objeto",
+      "comeca": "É uma glândula",
+      "etiqueta": "Glândula",
+      "texto": "Arma secreta",
+      "destaque": "secreta",
+      "acao": "glandula"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "Se o fedor",
+      "texto": "Finge de morto",
+      "destaque": "morto",
+      "acao": "queda",
+      "quadros": {
+        "finge": 38,
+        "morto": 48
+      }
+    },
+    {
+      "tipo": "frase",
+      "comeca": "Boca aberta",
+      "texto": "Até uma hora",
+      "destaque": "hora",
+      "acao": "morto",
+      "quadros": {
+        "hora": 48
+      }
+    },
+    {
+      "tipo": "frase",
+      "comeca": "Igual você",
+      "texto": "Modo sofá",
+      "destaque": "sofá",
+      "acao": "sofa"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "A jararaca",
+      "texto": "Vira janta",
+      "destaque": "janta",
+      "acao": "jararaca",
+      "quadros": {
+        "morde": 22,
+        "vira": 45,
+        "janta": 53
+      }
+    },
+    {
+      "tipo": "objeto",
+      "comeca": "Seu sangue",
+      "etiqueta": "Sangue",
+      "texto": "Plano de saúde",
+      "destaque": "saúde",
+      "acao": "sangue"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "E ainda carrega",
+      "texto": "Filharada",
+      "destaque": "Filharada",
+      "acao": "filharada"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "Primeiro na bolsa",
+      "texto": "Bolsa",
+      "destaque": "Bolsa",
+      "acao": "bolsa"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "depois nas costas",
+      "texto": "Costas",
+      "destaque": "Costas",
+      "acao": "costas"
+    },
+    {
+      "tipo": "frase",
+      "comeca": "Pochete e",
+      "texto": "Pochete e mochila",
+      "destaque": "mochila",
+      "acao": "mochila"
+    },
+    {
+      "tipo": "final",
+      "comeca": "Se você é um gambá da",
+      "texto": "Segue o perfil",
+      "destaque": "perfil",
+      "acao": "cheiroso",
+      "quadros": {
+        "segue": 69
+      }
+    }
+  ]
+}

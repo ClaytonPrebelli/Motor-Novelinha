@@ -1,0 +1,16 @@
+# Fogão da Jé, Dia 3: Ideia roubada. Uma fala por linha, "quem: texto".
+# quem = narrador ou o id de um personagem (arquivo em serie/personagens/<id>.json)
+narrador: Jéssica começou seu sonho, mas a vizinha invejosa roubou sua ideia.
+narrador: Ontem vocês escolheram cozinha, com seguidora comentando sete vezes!
+narrador: Ela limpou tudo, e o pote subiu pra dezenove e vinte e cinco.
+narrador: Só cem marmitex custam quarenta e dois e setenta e cinco.
+narrador: Sem dinheiro pras compras, ela só deixou o cardápio pronto no portão.
+narrador: Aí a Dona Neide fotografou tudo e correu pra obra antes dela.
+neide: Com dezenove reais no pote, Jé? A obra agora é minha!
+davi: Mãe, ela vai ficar com tudo?
+je: Não! Se quem tá assistindo ajudar agora!
+narrador: Regra nova: seguiu dá um real, salvou dois e cinquenta, e compartilhou três reais!
+narrador: Como a Jé vira no Dia quatro?
+narrador: Sinal: pedir metade adiantado pro mestre. Compra tudo hoje, ou leva um não.
+narrador: Fiado: pegar embalagem e comida fiado na venda. Cozinha já, mas endivida.
+narrador: Comenta sinal ou fiado e manda pra quem odeia inveja!

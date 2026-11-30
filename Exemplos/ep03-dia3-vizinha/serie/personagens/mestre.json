@@ -1,0 +1,15 @@
+{
+  "nome": "Mestre de obras",
+  "papel": "figurante",
+  "descricao": "Chefe da obra da esquina. Quem decide se a marmita da Jé entra lá.",
+  "corpo": "adulto",
+  "porte": 1.08,
+  "pele": "#a06a48",
+  "cabelo": { "estilo": "raspado", "cor": "#2a2320" },
+  "acessorio": { "tipo": "capacete", "cor": "#ffd23a" },
+  "barba": { "tipo": "bigode", "cor": "#2a2320" },
+  "roupa": { "tipo": "camisa", "cor": "#e86a1f", "colete": "#ffe36b" },
+  "calca": "#3b5a8f",
+  "sapato": { "cor": "#5b4636", "solado": null },
+  "voz": { "gratis": "pm_santa", "tom": 1.0, "velocidade": 1.05, "elevenlabs": "" }
+}

@@ -1,0 +1,14 @@
+{
+  "nome": "Patrícia",
+  "papel": "ex-mulher (pressão)",
+  "descricao": "Trocou o Renato pelo Henrique. Manda mensagens esnobes que aumentam a pressão.",
+  "corpo": "adulto",
+  "porte": 0.8,
+  "pele": "#e7b59a",
+  "cabelo": { "estilo": "longo-lado", "cor": "#2b1917" },
+  "acessorio": { "tipo": "oculos-cabeca", "cor": "#0f172a" },
+  "brinco": "#ffd23a",
+  "roupa": { "tipo": "vestido-alca", "cor": "#be123c" },
+  "sapato": { "tipo": "salto", "cor": "#be123c" },
+  "voz": { "gratis": "pf_dora", "tom": 0.95, "velocidade": 1.05, "elevenlabs": "oi8rgjIfLgJRsQ6rbZh3" }
+}

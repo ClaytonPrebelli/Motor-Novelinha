@@ -1,0 +1,29 @@
+{
+  "dia": 1,
+  "titulo": "Trocado por um rico",
+  "caixaAnterior": 4.50,
+  "caixa": 4.50,
+  "progresso": 0,
+  "voto": { "a": "BARBA", "b": "TRAMPO" },
+  "trilha": true,
+  "sons": [
+    ["flash", 0.15, 0.85],
+    ["whoosh", "l02-0.04", 0.65],
+    ["pop", "l03+0.35", 0.8],
+    ["whoosh", "l04-0.04", 0.65],
+    ["pop", "l04+1.30", 0.8],
+    ["whoosh", "l05-0.04", 0.65],
+    ["queda", "l05+1.20", 0.75],
+    ["notificacao", "l06+0.05", 0.85],
+    ["whoosh", "l07-0.04", 0.65],
+    ["ding", "l08+0.08", 0.75],
+    ["impacto", "l09-0.04", 0.85],
+    ["whoosh", "l10-0.04", 0.65],
+    ["moedas", "l10+0.40", 0.75],
+    ["brilho", "l10+0.80", 0.75],
+    ["ding", "l10+1.20", 0.65],
+    ["pop", "l12+0.08", 0.8],
+    ["whoosh", "l13-0.04", 0.65],
+    ["carimbo", "l15+0.00", 0.85]
+  ]
+}

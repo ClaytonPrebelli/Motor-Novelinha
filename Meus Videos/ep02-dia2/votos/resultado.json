@@ -1,0 +1,70 @@
+{
+  "episodio": "Meus Videos/ep02-dia2",
+  "contadoEm": "2026-11-27T16:59:55.621Z",
+  "fonte": "comentarios.txt colado",
+  "fontes": {
+    "comentarios": "comentarios.txt colado",
+    "metricas": "informadas"
+  },
+  "avisos": [],
+  "metricasApi": null,
+  "voto": {
+    "a": {
+      "nome": "ARRUMAR",
+      "votos": 0,
+      "contas": 0
+    },
+    "b": {
+      "nome": "TROCAR",
+      "votos": 6,
+      "contas": 6
+    },
+    "comAsDuas": 0,
+    "vencedor": "TROCAR"
+  },
+  "extrato": {
+    "anterior": 432,
+    "linhas": [
+      {
+        "rotulo": "14 CURTIU",
+        "acao": "curtiu",
+        "quantidade": 14,
+        "valor": 1,
+        "subtotal": 14
+      },
+      {
+        "rotulo": "14 COMENTOU",
+        "acao": "comentou",
+        "quantidade": 14,
+        "valor": 2,
+        "subtotal": 28
+      },
+      {
+        "rotulo": "6 SALVOU",
+        "acao": "salvou",
+        "quantidade": 6,
+        "valor": 5,
+        "subtotal": 30
+      },
+      {
+        "rotulo": "2 COMPARTILHOU",
+        "acao": "compartilhou",
+        "quantidade": 2,
+        "valor": 10,
+        "subtotal": 20
+      }
+    ],
+    "total": 524,
+    "metricas": {
+      "curtiu": 14,
+      "comentou": 14,
+      "salvou": 6,
+      "compartilhou": 2
+    }
+  },
+  "proximoEpisodio": {
+    "dia": 3,
+    "caixaAnterior": 432,
+    "caixa": 524
+  }
+}

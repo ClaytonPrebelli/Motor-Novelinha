@@ -1,0 +1,4 @@
+curtiu=13
+comentou=17
+salvou=3
+compartilhou=7

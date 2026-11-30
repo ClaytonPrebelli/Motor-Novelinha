@@ -1,0 +1,14 @@
+{
+  "nome": "Henrique",
+  "papel": "o rico (contraste)",
+  "descricao": "O atual da Patrícia: mansão, clube, relógio caro. Contraste visual com a kitnet do Renato.",
+  "corpo": "adulto",
+  "pele": "#e0ac8b",
+  "cabelo": { "estilo": "topete", "cor": "#33241d" },
+  "oculos": { "forma": "escuro", "cor": "#0f172a" },
+  "roupa": { "tipo": "blazer", "cor": "#1e3a8a", "gravata": "#ffd23a" },
+  "calca": "#0f172a",
+  "sapato": { "tipo": "social", "cor": "#1e293b" },
+  "relogio": "#ffd23a",
+  "voz": { "gratis": "pm_alex", "tom": 0.95, "velocidade": 1.05, "elevenlabs": "" }
+}

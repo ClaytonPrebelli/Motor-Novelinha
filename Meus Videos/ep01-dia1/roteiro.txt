@@ -1,0 +1,15 @@
+# Perrengues do Cleitinho, Dia 1. Uma fala por linha, "quem: texto" (quem = narrador ou id do personagem).
+narrador: Cleitinho toca em dois bares por mês e quer chegar a dez em trinta dias.
+narrador: Hoje começa o desafio. O caixa abre em zero.
+narrador: O dono do bar da esquina chamou ele pra tocar na sexta.
+narrador: Trezentos reais por show. É o cachê dele agora.
+narrador: O problema é que a sexta está cheia e o cabo do violão já chiou ontem.
+narrador: Cada curtida e cada comentário entram como caixinha de mentira no caixa.
+cleitinho: Se o playback falhar, ninguém ouve o violão.
+narrador: Ele pode aceitar e garantir o show de trezentos.
+narrador: A: aceita. Toca hoje, leva o cachê e chega em casa tarde.
+narrador: B: pede quinhentos. Se o dono dissim, o show some.
+narrador: Como fica no Dia dois?
+narrador: Comenta A ou B.
+narrador: Marca aquele músico que você conhece.
+narrador: O dinheiro da série é fictício. É só placar de apoio.

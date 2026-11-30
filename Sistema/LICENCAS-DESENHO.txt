@@ -1,0 +1,29 @@
+LICENCAS DO QUE VEM NO MODO DESENHO DO MOTOR CRIATIVO
+
+Escrito para o Metodo (uso pessoal do comprador; nao revender):
+  Sistema/motor-2d (lib, scripts, player.html), Sistema/voz/*.py, preparar.ps1, skills, sons sintetizados
+  (Sistema/motor-2d/sons e gerado pelo proprio motor, sem arquivo de terceiros).
+
+Fontes (incluidas, SIL Open Font License 1.1, texto em Sistema/motor-2d/fontes/OFL-*.txt):
+  Fredoka (The Fredoka Project Authors), Nunito (The Nunito Project Authors),
+  Anton (The Anton Project Authors, Vernon Adams), Archivo Black (The Archivo Black Project Authors).
+
+Baixados na instalacao (nao vem no zip; cada um com a propria licenca):
+  Node.js (MIT) ........................ nodejs.org
+  Playwright e Chromium (Apache 2.0 / BSD) npm e Microsoft
+  ffmpeg-static (GPL; binario ffmpeg) ... npm / github.com/eugeneware/ffmpeg-static
+  uv (Apache 2.0 / MIT) ................ github.com/astral-sh/uv
+  Kokoro-82M e kokoro (Apache 2.0) ..... huggingface.co/hexgrad/Kokoro-82M
+  faster-whisper (MIT) e modelo Whisper small (MIT) huggingface.co/Systran
+
+Baixado so se o aluno pedir para estudar um video pelo link (o Claude pede licenca antes):
+  yt-dlp (Unlicense, dominio publico) ... github.com/yt-dlp/yt-dlp
+  Os videos de referencia baixados ficam so no computador do aluno, para estudo. Respeite os direitos
+  do criador: copie o formato, nunca o video, o personagem, a marca ou a arte.
+
+Exemplo Fogao da Je (Exemplos/ep03-dia3-vizinha): personagens, roteiro e voz sao do canal @fogaodaje,
+incluidos so para estudo. Nao publique o exemplo como se fosse seu.
+Exemplo Imagenopolis (Exemplos/ep01-dia1-reencontro): personagens, roteiro e voz sao do canal
+@imagenopolis, incluidos so para estudo. Nao publique o exemplo como se fosse seu.
+Exemplo Curiosidades de Papel (Exemplos/v01-curiosidade-polvo): roteiro, desenho e estilo escritos para o
+Metodo; voz gerada pela voz gratis do motor (Kokoro-82M, Apache 2.0).

@@ -1,0 +1,37 @@
+{
+  "formato": "curiosidade",
+  "titulo": "O POLVO TEM 3 CORAÇÕES",
+  "trilha": true,
+  "sons": [
+    [
+      "pop",
+      0.15,
+      0.8
+    ],
+    [
+      "whoosh",
+      "l02",
+      0.6
+    ],
+    [
+      "brilho",
+      "l02+0.3",
+      0.6
+    ],
+    [
+      "queda",
+      "l03",
+      0.5
+    ],
+    [
+      "pop",
+      "l04",
+      0.8
+    ]
+  ],
+  "pausas": {
+    "l02": 0.3,
+    "l03": 0.5,
+    "l04": 0.6
+  }
+}

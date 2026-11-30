@@ -1,0 +1,70 @@
+{
+  "episodio": "Meus Videos/ep03-dia3",
+  "contadoEm": "2026-11-29T21:47:25.055Z",
+  "fonte": "comentarios.txt colado",
+  "fontes": {
+    "comentarios": "comentarios.txt colado",
+    "metricas": "informadas"
+  },
+  "avisos": [],
+  "metricasApi": null,
+  "voto": {
+    "a": {
+      "nome": "ARNALDO",
+      "votos": 0,
+      "contas": 0
+    },
+    "b": {
+      "nome": "BETO",
+      "votos": 5,
+      "contas": 0
+    },
+    "comAsDuas": 0,
+    "vencedor": "BETO"
+  },
+  "extrato": {
+    "anterior": 754,
+    "linhas": [
+      {
+        "rotulo": "16 CURTIU",
+        "acao": "curtiu",
+        "quantidade": 16,
+        "valor": 1,
+        "subtotal": 16
+      },
+      {
+        "rotulo": "11 COMENTOU",
+        "acao": "comentou",
+        "quantidade": 11,
+        "valor": 2,
+        "subtotal": 22
+      },
+      {
+        "rotulo": "5 SALVOU",
+        "acao": "salvou",
+        "quantidade": 5,
+        "valor": 5,
+        "subtotal": 25
+      },
+      {
+        "rotulo": "2 COMPARTILHOU",
+        "acao": "compartilhou",
+        "quantidade": 2,
+        "valor": 10,
+        "subtotal": 20
+      }
+    ],
+    "total": 837,
+    "metricas": {
+      "curtiu": 16,
+      "comentou": 11,
+      "salvou": 5,
+      "compartilhou": 2
+    }
+  },
+  "proximoEpisodio": {
+    "dia": 4,
+    "caixaAnterior": 754,
+    "caixa": 837
+  }
+}

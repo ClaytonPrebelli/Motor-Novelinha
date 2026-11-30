@@ -1,0 +1,111 @@
+{
+ "duracao": 44.8,
+ "origem": "ElevenLabs (vozes do Imagenópolis, EP01 publicado), tempos por palavra do alinhamento da ElevenLabs",
+ "falas": [
+  {
+   "id": "l01",
+   "quem": "narrador",
+   "texto": "Ele perdeu esposa e filha pra um cara rico. Hoje só tem trinta dias até o reencontro.",
+   "t0": 0.05,
+   "t1": 4.71
+  },
+  {
+   "id": "l02",
+   "quem": "narrador",
+   "texto": "Olha pro Renato.",
+   "t0": 4.71,
+   "t1": 5.57
+  },
+  {
+   "id": "l03",
+   "quem": "narrador",
+   "texto": "Depois que a Patrícia deixou ele e levou a Sofia pra mansão do Henrique, ele se largou inteiro.",
+   "t0": 5.59,
+   "t1": 10.12
+  },
+  {
+   "id": "l04",
+   "quem": "narrador",
+   "texto": "O colchão tá no chão. A pia tem louça de terça.",
+   "t0": 10.16,
+   "t1": 12.74
+  },
+  {
+   "id": "l05",
+   "quem": "narrador",
+   "texto": "A barba cresceu mais que o saldo do banco: quatro reais e cinquenta.",
+   "t0": 12.78,
+   "t1": 16.1
+  },
+  {
+   "id": "l06",
+   "quem": "narrador",
+   "texto": "Aí chega o convite dela no celular.",
+   "t0": 16.16,
+   "t1": 17.94
+  },
+  {
+   "id": "l07",
+   "quem": "patricia",
+   "texto": "Em trinta dias é o aniversário da Sofia no clube do Henrique. Se vier, vem apresentável.",
+   "t0": 17.97,
+   "t1": 23.33
+  },
+  {
+   "id": "l08",
+   "quem": "sofia",
+   "texto": "Pai, não liga pra ela. Vem, eu tô com saudade.",
+   "t0": 23.43,
+   "t1": 26.23
+  },
+  {
+   "id": "l09",
+   "quem": "renato",
+   "texto": "Eu vou chegar lá outro homem, filha.",
+   "t0": 26.35,
+   "t1": 28.68
+  },
+  {
+   "id": "l10",
+   "quem": "narrador",
+   "texto": "Agora é você quem manda.",
+   "t0": 28.82,
+   "t1": 30.44
+  },
+  {
+   "id": "l11",
+   "quem": "narrador",
+   "texto": "Cada ação sua vira dinheiro na conta dele, ainda mais salvar e mandar!",
+   "t0": 30.44,
+   "t1": 34.29
+  },
+  {
+   "id": "l12",
+   "quem": "narrador",
+   "texto": "O Renato começa por onde no Dia dois?",
+   "t0": 34.29,
+   "t1": 36.33
+  },
+  {
+   "id": "l13",
+   "quem": "narrador",
+   "texto": "Barba: corta o cabelo e tira a cara de derrotado.",
+   "t0": 36.4,
+   "t1": 39.09
+  },
+  {
+   "id": "l14",
+   "quem": "narrador",
+   "texto": "Trampo: arruma um corre hoje pra não chegar quebrado.",
+   "t0": 39.09,
+   "t1": 41.86
+  },
+  {
+   "id": "l15",
+   "quem": "narrador",
+   "texto": "Comenta uma palavra, porque a maioria decide amanhã.",
+   "t0": 41.88,
+   "t1": 44.66
+  }
+ ]
+}

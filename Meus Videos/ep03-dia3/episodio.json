@@ -1,0 +1,27 @@
+{
+  "dia": 3,
+  "estilo": "cleitinho-suave",
+  "titulo": "Os dois contratos",
+  "caixaAnterior": 454,
+  "caixa": 754,
+  "progresso": 0,
+  "personagens": ["cleitinho", "beto", "arnaldo"],
+  "ganhos": {
+    "l07": 1.35,
+    "l11": 1.35,
+    "l13": 1.35,
+    "l21": 1.35
+  },
+  "voto": {
+    "a": "ARNALDO",
+    "b": "BETO"
+  },
+  "trilha": true,
+  "sons": [
+    ["pop", 0.2, 0.8],
+    ["whoosh", "l03", 0.6],
+    ["moedas", "l03+0.3", 0.7],
+    ["moedas", "l06", 0.7],
+    ["pop", "l10", 0.9]
+  ]
+}

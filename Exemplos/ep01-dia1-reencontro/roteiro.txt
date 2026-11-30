@@ -1,0 +1,17 @@
+# Imagenópolis, Dia 1: Trocado por um rico. Uma fala por linha, "quem: texto".
+# quem = narrador ou o id de um personagem (arquivo em serie/personagens/<id>.json)
+narrador: Ele perdeu esposa e filha pra um cara rico. Hoje só tem trinta dias até o reencontro.
+narrador: Olha pro Renato.
+narrador: Depois que a Patrícia deixou ele e levou a Sofia pra mansão do Henrique, ele se largou inteiro.
+narrador: O colchão tá no chão. A pia tem louça de terça.
+narrador: A barba cresceu mais que o saldo do banco: quatro reais e cinquenta.
+narrador: Aí chega o convite dela no celular.
+patricia: Em trinta dias é o aniversário da Sofia no clube do Henrique. Se vier, vem apresentável.
+sofia: Pai, não liga pra ela. Vem, eu tô com saudade.
+renato: Eu vou chegar lá outro homem, filha.
+narrador: Agora é você quem manda.
+narrador: Cada ação sua vira dinheiro na conta dele, ainda mais salvar e mandar!
+narrador: O Renato começa por onde no Dia dois?
+narrador: Barba: corta o cabelo e tira a cara de derrotado.
+narrador: Trampo: arruma um corre hoje pra não chegar quebrado.
+narrador: Comenta uma palavra, porque a maioria decide amanhã.

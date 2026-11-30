@@ -1,0 +1,5 @@
+Aqui ficam os seus estilos visuais, um arquivo por estilo
+(ex.: papel-recortado.json) e a folha do look de cada um.
+Diga ao Claude "quero outro estilo" (massinha, anime, papel recortado,
+as cores da minha marca, parecido com um video de referencia).
+Exemplo pronto: Exemplos/v01-curiosidade-polvo/serie/estilos/

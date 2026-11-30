@@ -1,0 +1,18 @@
+# Perrengues do Cleitinho, Dia 2. Uma fala por linha, "quem: texto" (quem = narrador ou id do personagem).
+narrador: Vocês votaram A e Cleitinho aceitou o show do Seu Beto.
+narrador: Entraram cento e trinta e dois reais na caixinha de comentários.
+narrador: No meio da música, o cabo do violão chiou.
+cleitinho: Fiquei suando frio, desliguei o violão e fui só no playback.
+cleitinho: Ninguém percebeu. O público cantou mais alto ainda.
+narrador: Seu Beto gostou e pagou o cachê de trezentos.
+narrador: Show avulso. Ainda não virou bar fixo.
+narrador: Aí Seu Arnaldo, dono de outro bar, chega com uma notícia.
+arnaldo: Ouvi tudo. Quero você no meu bar já no sábado.
+cleitinho: Sábado? O cabo ainda está chiando.
+narrador: Agora tem duas saídas.
+narrador: A: arrumar o cabo por vinte e cinco. Barato, mas pode chiar de novo.
+narrador: B: comprar um novo por setenta. Som limpo, mas gasta mais.
+cleitinho: Você decide. Comenta A ou B.
+narrador: Marca o músico que já escondeu o violão no playback.
+narrador: O dinheiro da série é fictício.
+narrador: Cada curtida, comentário ou compartilhamento gera dinheiro na caixinha.

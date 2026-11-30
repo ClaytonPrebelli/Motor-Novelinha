@@ -1,0 +1,4 @@
+Aqui ficam os personagens da sua serie, um arquivo por personagem (ex.: tonho.json).
+Diga ao Claude "cria um personagem" e ele monta com voce.
+Exemplos prontos: Exemplos/ep03-dia3-vizinha/serie/personagens/ (Fogao da Je)
+e Exemplos/ep01-dia1-reencontro/serie/personagens/ (Imagenopolis)

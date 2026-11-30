@@ -1,0 +1,24 @@
+.env
+.env.*
+*.pem
+*.key
+*.log
+Thumbs.db
+desktop.ini
+node_modules/
+Sistema/node/
+Sistema/navegador/
+Sistema/voz/.venv/
+Sistema/voz/uv/
+Sistema/voz/python/
+Sistema/voz/cache/
+Sistema/voz/modelos/
+Sistema/voz/piper/
+Sistema/motor/whisper.cpp/*.bin
+Sistema/motor/whisper.cpp/*.exe
+Sistema/motor/whisper.cpp/*.dll
+frames/
+renders/
+**/audio/falas/
+Meus Videos/**/saida/trecho*.mp4
+Meus Videos/**/saida/*.tmp

@@ -1,0 +1,28 @@
+{
+  "dia": 4,
+  "estilo": "cleitinho-suave",
+  "titulo": "A portaria do Beto",
+  "caixaAnterior": 754,
+  "caixa": 837,
+  "progresso": 10,
+  "personagens": ["cleitinho", "beto", "arnaldo"],
+  "voto": {
+    "a": "ARNALDO",
+    "b": "EVENTO"
+  },
+  "trilha": true,
+  "ganhos": {
+    "l05": 1.35,
+    "l06": 1.35,
+    "l14": 1.35,
+    "l16": 1.35,
+    "l24": 1.35
+  },
+  "sons": [
+    ["pop", 0.2, 0.8],
+    ["whoosh", "l05", 0.8],
+    ["whoosh", "l10", 0.8],
+    ["moedas", "l14", 0.7],
+    ["pop", "l23", 0.9]
+  ]
+}

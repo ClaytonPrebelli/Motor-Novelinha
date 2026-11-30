@@ -1,0 +1,24 @@
+# Perrengues do Cleitinho, Dia 3. Uma fala por linha, "quem: texto" (quem = narrador ou id do personagem).
+narrador: Vocês votaram B e Cleitinho trocou o cabo por setenta reais.
+narrador: Os comentários e interações somaram noventa e dois reais.
+narrador: A caixa foi a quinhentos e vinte e quatro. Saíram setenta do cabo e sobraram quatrocentos e cinquenta e quatro.
+narrador: No sábado, o bar do Arnaldo estava cheio.
+narrador: O som saiu limpo e o cachê do Seu Arnaldo entrou.
+narrador: Trezentos reais a mais. Caixa em setecentos e cinquenta e quatro.
+cleitinho: Finalmente. Nem precisei esconder o violão no playback.
+narrador: O Arnaldo chamou o Cleitinho no canto e estendeu um papel.
+arnaldo: Toca todo sábado aqui. Trezentos por show. Com exclusividade.
+narrador: Aí o Beto chega com outro papel na mão.
+beto: Eu te dei o primeiro palco. Todo sábado comigo, sem exclusividade.
+narrador: Os dois são irmãos. Não se falam faz anos.
+cleitinho: Eu só queria tocar. Agora virei o meio do conflito.
+narrador: O Arnaldo quer fechar exclusivo. O Beto quer sábado fixo e livre.
+narrador: A promessa da série é tocar em dez bares em trinta dias.
+narrador: Exclusividade dá cachê garantido, mas fecha as outras portas.
+narrador: Sem exclusividade, ele segue correndo atrás dos dez bares.
+narrador: Como fica no Dia quatro?
+narrador: A: fechar com o Arnaldo. Cachê garantido, um bar fixo, exclusividade.
+narrador: B: fechar com o Beto. Todo sábado fixo, um bar fixo na mão, sem exclusividade e outros bares livres.
+cleitinho: Você decide. Comenta A ou B.
+narrador: Curtidas, comentários e compartilhamentos somam na caixinha fictícia.
+narrador: O dinheiro da série é fictício.

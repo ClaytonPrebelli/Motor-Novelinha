@@ -1,0 +1,18 @@
+{
+  "nome": "Seu Arnaldo",
+  "papel": "coadjuvante",
+  "descricao": "Dono de outro bar, não o da esquina. Irmão do Seu Beto e dono do imóvel onde fica o bar do irmão. Roupa social, camisa preta, cabelo curto, pele branca. Ouviu o show do Dia 1 no bar do Seu Beto, chamou Cleitinho para tocar no dele já no sábado, quer exclusividade e oferece perdoar o aluguel atrasado em troca.",
+  "corpo": "adulto",
+  "porte": 1.05,
+  "altura": 1.0,
+  "pele": "#f0d2bd",
+  "bochecha": false,
+  "cilios": false,
+  "sardas": false,
+  "cabelo": { "estilo": "curto", "cor": "#1d1a24" },
+  "roupa": { "tipo": "camisa", "cor": "#111827", "manga": "longa" },
+  "calca": "#1f2937",
+  "sapato": { "cor": "#111827", "solado": "#0f172a", "tipo": "social" },
+  "relogio": "#0f0f12",
+  "voz": { "gratis": "pm_alex", "tom": 0.92, "velocidade": 1.05, "elevenlabs": "" }
+}

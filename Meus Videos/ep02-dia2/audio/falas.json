@@ -1,0 +1,125 @@
+{
+ "duracao": 55.09,
+ "origem": "gravação do aluno; tempos: Whisper (139 de 153 palavras ouvidas; o resto entre as vizinhas)",
+ "falas": [
+  {
+   "id": "l01",
+   "quem": "narrador",
+   "texto": "Vocês votaram A e Cleitinho aceitou o show do Seu Beto.",
+   "t0": 0,
+   "t1": 3.32
+  },
+  {
+   "id": "l02",
+   "quem": "narrador",
+   "texto": "Entraram cento e trinta e dois reais na caixinha de comentários.",
+   "t0": 3.58,
+   "t1": 6.44
+  },
+  {
+   "id": "l03",
+   "quem": "narrador",
+   "texto": "No meio da música, o cabo do violão chiou.",
+   "t0": 6.98,
+   "t1": 9.3
+  },
+  {
+   "id": "l04",
+   "quem": "cleitinho",
+   "texto": "Fiquei suando frio, desliguei o violão e fui só no playback.",
+   "t0": 9.54,
+   "t1": 13.72
+  },
+  {
+   "id": "l05",
+   "quem": "cleitinho",
+   "texto": "Ninguém percebeu. O público cantou mais alto ainda.",
+   "t0": 14.38,
+   "t1": 17.96
+  },
+  {
+   "id": "l06",
+   "quem": "narrador",
+   "texto": "Seu Beto gostou e pagou o cachê de trezentos.",
+   "t0": 18.36,
+   "t1": 20.87
+  },
+  {
+   "id": "l07",
+   "quem": "narrador",
+   "texto": "Show avulso. Ainda não virou bar fixo.",
+   "t0": 21.2,
+   "t1": 23.68
+  },
+  {
+   "id": "l08",
+   "quem": "narrador",
+   "texto": "Aí Seu Arnaldo, dono de outro bar, chega com uma notícia.",
+   "t0": 23.96,
+   "t1": 27.14
+  },
+  {
+   "id": "l09",
+   "quem": "arnaldo",
+   "texto": "Ouvi tudo. Quero você no meu bar já no sábado.",
+   "t0": 27.14,
+   "t1": 30.6
+  },
+  {
+   "id": "l10",
+   "quem": "cleitinho",
+   "texto": "Sábado? O cabo ainda está chiando.",
+   "t0": 30.96,
+   "t1": 33.1
+  },
+  {
+   "id": "l11",
+   "quem": "narrador",
+   "texto": "Agora tem duas saídas.",
+   "t0": 33.42,
+   "t1": 34.72
+  },
+  {
+   "id": "l12",
+   "quem": "narrador",
+   "texto": "A: arrumar o cabo por vinte e cinco. Barato, mas pode chiar de novo.",
+   "t0": 35.06,
+   "t1": 39.38
+  },
+  {
+   "id": "l13",
+   "quem": "narrador",
+   "texto": "B: comprar um novo por setenta. Som limpo, mas gasta mais.",
+   "t0": 39.76,
+   "t1": 43.76
+  },
+  {
+   "id": "l14",
+   "quem": "cleitinho",
+   "texto": "Você decide. Comenta A ou B.",
+   "t0": 44.2,
+   "t1": 46.32
+  },
+  {
+   "id": "l15",
+   "quem": "narrador",
+   "texto": "Marca o músico que já escondeu o violão no playback.",
+   "t0": 46.66,
+   "t1": 48.84
+  },
+  {
+   "id": "l16",
+   "quem": "narrador",
+   "texto": "O dinheiro da série é fictício.",
+   "t0": 49.3,
+   "t1": 50.74
+  },
+  {
+   "id": "l17",
+   "quem": "narrador",
+   "texto": "Cada curtida, comentário ou compartilhamento gera dinheiro na caixinha.",
+   "t0": 51,
+   "t1": 54.7
+  }
+ ]
+}

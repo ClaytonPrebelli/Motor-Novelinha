@@ -1,0 +1,22 @@
+{
+  "dia": 1,
+  "titulo": "O primeiro convite",
+  "caixaAnterior": 0,
+  "caixa": 0,
+  "progresso": 0,
+  "voto": {
+    "a": "ACEITA",
+    "b": "NEGOCIA"
+  },
+  "trilha": true,
+  "sons": [
+    ["pop", 0.2, 0.8],
+    ["whoosh", "l02", 0.6],
+    ["moedas", "l04+0.3", 0.7],
+    ["pop", "l03+0.6", 0.8],
+    ["moedas", "l06+0.3", 0.7],
+    ["pop", "l08+0.3", 0.8],
+    ["whoosh", "l09", 0.6],
+    ["pop", "l11+0.2", 0.7]
+  ]
+}

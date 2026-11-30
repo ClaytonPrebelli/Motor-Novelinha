@@ -1,0 +1,5 @@
+# O POLVO TEM 3 CORAÇÕES (curiosidade, ~10 s). Uma fala por linha, "quem: texto".
+narrador: O polvo tem três corações.
+narrador: Dois mandam o sangue para as guelras. O terceiro, para o corpo todo.
+narrador: E o sangue dele é azul.
+narrador: Você sabia? Comenta aqui.
