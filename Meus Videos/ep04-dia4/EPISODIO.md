@@ -47,3 +47,11 @@ falhas no canal e no botão; incluída a fala com o Beto sobre a portaria.
 com Whisper (234 de 254 palavras ouvidas). Ganhos de 1,35 aplicados às falas do
 Cleitinho (l05, l06, l14, l16, l24). Vídeo, folha de contato e capas refeitos.
 Volume final: -14 LUFS, pico real -1,1 dBTP, duração 85,4 s.
+30/11/2026: votos e caixinha do Dia 4 contados no modo manual. O aluno colou
+os 9 comentários do Reel e leu o painel do Instagram em 30/11/2026: curtidas 11,
+comentários 9, salvamentos 5, compartilhamentos 3. O número 31 do painel era o
+total de interações e foi desconsiderado; seguidores novos não informados.
+EVENTO venceu com 3 votos literais a 0 (100%). Seis comentários sem A ou B não
+entraram na contagem, embora vários fossem a favor da portaria. Caixa do Dia 4:
+R$ 837,00 + R$ 84,00 = R$ 921,00. Resultado em
+`Meus Videos/ep04-dia4/votos/RESULTADO.md`.

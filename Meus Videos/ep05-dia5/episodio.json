@@ -1,0 +1,28 @@
+{
+  "dia": 5,
+  "estilo": "cleitinho-suave",
+  "titulo": "A aposta do Arnaldo",
+  "caixaAnterior": 837,
+  "caixa": 1421,
+  "progresso": 10,
+  "personagens": ["cleitinho", "beto", "arnaldo"],
+  "voto": {
+    "a": "ASSINAR",
+    "b": "DENUNCIAR"
+  },
+  "trilha": true,
+  "ganhos": {
+    "l01": 1.35,
+    "l05": 1.35,
+    "l14": 1.35
+  },
+  "sons": [
+    ["pop", 0.2, 0.8],
+    ["whoosh", "l02", 0.6],
+    ["moedas", "l03+0.3", 0.7],
+    ["pop", "l08", 0.9],
+    ["moedas", "l09+0.4", 0.85],
+    ["queda", "l11+0.4", 0.85],
+    ["pop", "l14", 0.9]
+  ]
+}
