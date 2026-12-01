@@ -11,4 +11,7 @@ export type Estilo = {
   Cena: React.FC<PropsCena>;
   Legenda: React.FC<PropsLegenda>;
   legendaNasCenas: TipoCena[];
+  // Estilos com um 3D contínuo (NOVELINHA): uma cena só, do começo ao fim,
+  // com palco, elenco e câmera calculados por quadro.
+  CenaUnica?: boolean;
 };

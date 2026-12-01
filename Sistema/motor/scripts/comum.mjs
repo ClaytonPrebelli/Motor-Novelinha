@@ -19,7 +19,9 @@ export const pastaDoTema = (tema) => {
   }
   const exemplo = tema.match(/^exemplos?[/\\](.+)$/i);
   const pasta = exemplo ? path.join(EXEMPLOS, exemplo[1]) : path.join(VIDEOS, tema);
-  if (!fs.existsSync(path.join(pasta, "video.json"))) {
+  const temPlano = fs.existsSync(path.join(pasta, "video.json"));
+  const temNovelinha = fs.existsSync(path.join(pasta, "episodio.json")) && fs.existsSync(path.join(pasta, "cenas3d.json"));
+  if (!temPlano && !temNovelinha) {
     const meus = fs.existsSync(VIDEOS) ? fs.readdirSync(VIDEOS).filter((n) => fs.existsSync(path.join(VIDEOS, n, "video.json"))) : [];
     console.error(`Não achei o vídeo "${tema}". Seus vídeos: ${meus.join(", ") || "(nenhum)"}. Exemplos: ${fs.readdirSync(EXEMPLOS).map((n) => "exemplos/" + n).join(", ")}`);
     process.exit(1);
@@ -30,8 +32,20 @@ export const pastaDoTema = (tema) => {
 // Nome curto usado dentro do motor (a pasta do vídeo é ligada nele).
 const APELIDO = "video";
 
-// Arquivos que o motor lê de cada vídeo
-const USADOS = ["video.json", "roteiro.txt", "palavras.json", "narracao.mp3"];
+// Arquivos que o motor lê de cada vídeo (2D e novelinha 3D)
+const USADOS = [
+  "video.json",
+  "roteiro.txt",
+  "palavras.json",
+  "narracao.mp3",
+  "episodio.json",
+  "cenas3d.json",
+  "elenco.json",
+  "audio/falas.json",
+  "audio/palavras.json",
+  "audio/visemas.json",
+  "audio/voz.mp3",
+];
 
 // Empacota o motor e lê o vídeo (cenas, tempos e duração). Só os arquivos
 // deste vídeo vão para o pacote (numa pasta temporária), para o render não
@@ -42,7 +56,11 @@ export const prepararVideo = async (tema) => {
   const publica = fs.mkdtempSync(path.join(os.tmpdir(), "vaif-"));
   fs.mkdirSync(path.join(publica, APELIDO));
   for (const arq of USADOS) {
-    if (fs.existsSync(path.join(pasta, arq))) fs.copyFileSync(path.join(pasta, arq), path.join(publica, APELIDO, arq));
+    const de = path.join(pasta, arq);
+    if (!fs.existsSync(de)) continue;
+    const para = path.join(publica, APELIDO, arq);
+    fs.mkdirSync(path.dirname(para), { recursive: true });
+    fs.copyFileSync(de, para);
   }
   const serveUrl = await bundle({ entryPoint: path.join(MOTOR, "src", "index.ts"), publicDir: publica });
   const inputProps = { tema: APELIDO };

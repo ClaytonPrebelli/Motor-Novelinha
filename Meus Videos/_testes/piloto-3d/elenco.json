@@ -1,0 +1,93 @@
+{
+ "arnaldo": {
+  "id": "arnaldo",
+  "nome": "Seu Arnaldo",
+  "pele": "#f0d2bd",
+  "cabelo": {
+   "estilo": "curto",
+   "cor": "#1d1a24"
+  },
+  "roupa": {
+   "tipo": "camisa",
+   "cor": "#111827",
+   "manga": "longa"
+  },
+  "calca": "#1f2937",
+  "sapato": {
+   "cor": "#111827",
+   "solado": "#0f172a",
+   "tipo": "social"
+  },
+  "altura": 1,
+  "porte": 1.05,
+  "temperamento": "contido"
+ },
+ "beto": {
+  "id": "beto",
+  "nome": "Seu Beto",
+  "pele": "#c98f63",
+  "cabelo": {
+   "estilo": "careca",
+   "cor": "#1d1a24"
+  },
+  "roupa": {
+   "tipo": "camisa",
+   "cor": "#166534",
+   "avental": "#15803d",
+   "emblema": "B"
+  },
+  "calca": "#1f2937",
+  "sapato": {
+   "cor": "#111827",
+   "solado": "#0f172a"
+  },
+  "altura": 1,
+  "porte": 1.05,
+  "temperamento": "contido"
+ },
+ "cleitinho": {
+  "id": "cleitinho",
+  "nome": "Cleitinho",
+  "pele": "#e3b894",
+  "cabelo": {
+   "estilo": "espetado",
+   "cor": "#171419"
+  },
+  "roupa": {
+   "tipo": "camisa",
+   "cor": "#1d4ed8",
+   "manga": "curta"
+  },
+  "calca": "#2b3a55",
+  "sapato": {
+   "cor": "#1f2937",
+   "solado": "#111827"
+  },
+  "altura": 1,
+  "porte": 1,
+  "temperamento": "agita as mãos"
+ },
+ "dono-do-bar": {
+  "id": "dono-do-bar",
+  "nome": "Seu Beto",
+  "pele": "#c98f63",
+  "cabelo": {
+   "estilo": "careca",
+   "cor": "#1d1a24"
+  },
+  "roupa": {
+   "tipo": "camisa",
+   "cor": "#166534",
+   "avental": "#15803d",
+   "emblema": "B"
+  },
+  "calca": "#1f2937",
+  "sapato": {
+   "cor": "#111827",
+   "solado": "#0f172a"
+  },
+  "altura": 1,
+  "porte": 1.05,
+  "temperamento": "contido"
+ }
+}

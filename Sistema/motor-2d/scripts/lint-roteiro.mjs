@@ -28,6 +28,11 @@ const semTags = (s) => String(s).replace(/\[[^\]]*\]/g, ' ');
 const palavras = (s) => semTags(s).split(/\s+/).filter((p) => /[\p{L}\p{N}]/u.test(p));
 // fala média medida nos 5 episódios: 2,9 palavras por segundo
 const PALAVRAS_POR_SEGUNDO = 2.9;
+// duração de cada formato (segundos). A série tem a faixa dela; avulso tem a sua.
+const LIMITES = {
+  serie: [35, 55], curiosidade: [15, 35], historia: [30, 60],
+  esquete: [15, 40], explicacao: [25, 50], humor: [10, 30],
+};
 // número que pode ser dinheiro. "dois bares", "dez dias" e "um bar" são quantidade, não caixa.
 const ehDinheiro = (v) => v.valor >= 100;
 
@@ -111,9 +116,9 @@ function analisar(pasta, detalhes = false) {
   const arquivado = fs.existsSync(path.join(pasta, 'saida', 'video.mp4'));
   const aviso = (tipo, texto) => avisos.push({ tipo, texto });
 
-  // 1. narrador
+  // 1. narrador (regra da série; em vídeo avulso a narração é o normal)
   const pctNarrador = roteiro.length ? Math.round(100 * narrador.length / roteiro.length) : 0;
-  if (!arquivado && pctNarrador > 35) aviso('narrador', `O narrador fala ${pctNarrador}% das falas (${narrador.length} de ${roteiro.length}). O limite é 35%. Passe informação para cena ou para os personagens.`);
+  if (!arquivado && ehSerie && pctNarrador > 35) aviso('narrador', `O narrador fala ${pctNarrador}% das falas (${narrador.length} de ${roteiro.length}). O limite é 35%. Passe informação para cena ou para os personagens.`);
 
   // 2. tamanho das falas
   if (!arquivado) for (const f of roteiro) {
@@ -168,9 +173,11 @@ function analisar(pasta, detalhes = false) {
     });
   }
 
-  // 7. duração
-  if (!arquivado && duracao > 55) aviso('duracao', `Estimativa de ${duracao.toFixed(0)} s com ${totalPalavras} palavras. Acima de 55 s, corte cena.`);
-  if (!arquivado && duracao < 35) aviso('duracao', `Estimativa de ${duracao.toFixed(0)} s. Curto demais para um episódio de série (35 a 55 s).`);
+  // 7. duração (cada formato tem a sua faixa)
+  const formato = ep.formato || (ehSerie ? 'serie' : 'curiosidade');
+  const [minDur, maxDur] = LIMITES[formato] || [15, 60];
+  if (!arquivado && duracao > maxDur) aviso('duracao', `Estimativa de ${duracao.toFixed(0)} s com ${totalPalavras} palavras. O formato ${formato} pede até ${maxDur} s. Corte cena, não piada.`);
+  if (!arquivado && duracao < minDur) aviso('duracao', `Estimativa de ${duracao.toFixed(0)} s. O formato ${formato} pede de ${minDur} a ${maxDur} s.`);
 
   // 8. fios da bíblia parados (a meta de bares é o fio principal, sempre lembrado em cena)
   if (ehSerie) for (const fio of fiosAbertos(path.join(MINHA_SERIE, 'BIBLIA.md'), dia)) {

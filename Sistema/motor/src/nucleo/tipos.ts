@@ -1,11 +1,12 @@
 // O que o Claude escreve no video.json de cada vídeo e o que o motor
 // calcula a partir disso. Tempos em milissegundos; quadros a 30 por segundo.
+import type { DadosNovelinha } from "./tiposNovelinha";
 
 export const FPS = 30;
 export const LARGURA = 1080;
 export const ALTURA = 1920;
 
-export type NomeEstilo = "bicho" | "manchete" | "papel" | "raio-x" | "miniatura";
+export type NomeEstilo = "bicho" | "novelinha" | "manchete" | "papel" | "raio-x" | "miniatura";
 
 export type TipoCena = "gancho" | "numero" | "lista" | "frase" | "objeto" | "final";
 
@@ -60,6 +61,10 @@ export type DadosVideo = {
   provisorio: boolean;
   semTexto?: boolean;
   duracaoQuadros: number;
+  // Estilo NOVELINHA: elenco, falas, visemas e plano 3D
+  novelinha?: DadosNovelinha;
+  // Arquivo de voz dentro da pasta do vídeo (padrão: narracao.mp3)
+  audioArquivo?: string;
 };
 
 export type PropsVideo = { tema: string; dados?: DadosVideo };

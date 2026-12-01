@@ -1,0 +1,17 @@
+{
+  "formato": "humor",
+  "titulo": "O REFRAO DO CELULAR",
+  "trilha": false,
+  "sons": [
+    ["pop", "l01", 0.7],
+    ["tique", "l02", 0.6],
+    ["tique", "l02+0.5", 0.5],
+    ["whoosh", "l04", 0.5],
+    ["notificacao", "l05+0.25", 0.7],
+    ["notificacao", "l05+0.55", 0.7],
+    ["notificacao", "l05+0.85", 0.7],
+    ["ding", "l06", 0.6],
+    ["pop", "l07", 0.5],
+    ["vitoria", "l08", 0.55]
+  ]
+}

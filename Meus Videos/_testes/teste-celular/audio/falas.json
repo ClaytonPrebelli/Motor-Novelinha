@@ -1,0 +1,62 @@
+{
+ "duracao": 16.55,
+ "origem": "voz gratis; tempos: Whisper (55 de 57 palavras ouvidas; o resto estimado)",
+ "falas": [
+  {
+   "id": "l01",
+   "quem": "cleitinho",
+   "texto": "Boa noite, pessoal do balcão. Essa é nova.",
+   "t0": 0.04,
+   "t1": 2.19
+  },
+  {
+   "id": "l02",
+   "quem": "narrador",
+   "texto": "Ele gira a cravelha. A corda geme.",
+   "t0": 2.27,
+   "t1": 4.16
+  },
+  {
+   "id": "l03",
+   "quem": "cleitinho",
+   "texto": "Calma. Ainda tá afinando.",
+   "t0": 4.24,
+   "t1": 5.57
+  },
+  {
+   "id": "l04",
+   "quem": "beto",
+   "texto": "Afina no celular, meu filho. E segura o copo.",
+   "t0": 5.65,
+   "t1": 8.16
+  },
+  {
+   "id": "l05",
+   "quem": "narrador",
+   "texto": "O celular apita. Três vezes. No ritmo do samba.",
+   "t0": 8.24,
+   "t1": 10.89
+  },
+  {
+   "id": "l06",
+   "quem": "cleitinho",
+   "texto": "É isso. É esse o refrão.",
+   "t0": 10.97,
+   "t1": 12.27
+  },
+  {
+   "id": "l07",
+   "quem": "beto",
+   "texto": "O refrão é o teu celular?",
+   "t0": 12.35,
+   "t1": 13.93
+  },
+  {
+   "id": "l08",
+   "quem": "cleitinho",
+   "texto": "É o mais aplaudido da casa. Comenta aí.",
+   "t0": 14.01,
+   "t1": 16.2
+  }
+ ]
+}

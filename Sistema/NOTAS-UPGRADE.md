@@ -76,10 +76,74 @@ Este arquivo é o diário: o que foi feito, o que foi confirmado no código e o 
 - **A CONFIRMAR** na API: `/with-timestamps` com `eleven_v3`/`eleven_v4`, `speed` aceito, tags entre colchetes no alinhamento e limite por chamada.
 - Teste combinado: gerar a mesma fala em v2, v3 e v4 em `Meus Videos/_amostras-de-voz/` e ouvir às cegas.
 
-## F4 e F5: 3D e cenários (não começaram)
+## F4 e F5: 3D e cenários (em andamento)
 
-- O pacote pede autorização e piloto de 15 s antes de expandir. Nada foi tocado em `Sistema/motor/`.
-- O motor 3D existente só tem bichos (`Gamba.tsx`). O estilo `novelinha` ainda não existe.
+**Correção de rumo (01/12/2026):** o primeiro teste depois do F2 foi um vídeo 2D
+(`Meus Videos/_testes/teste-celular`). O Clayton corrigiu: o alvo é o motor novo,
+com boneco 3D, movimento, cenário e câmera. O teste 2D fica só como registro do
+fluxo; não é o visual aprovado.
+
+**Decisão do Clayton:** o primeiro boneco é **procedural**, feito em código, sem
+GLB e sem licença de terceiro (opção mais rápida e 100% ajustável). Se o visual
+não agradar, o próximo caminho é um humanoide CC0.
+
+### O que já existe no repositório
+
+- `Sistema/motor/src/estilos/novelinha/`
+  - `Boneco.tsx`: corpo articulado (ombro, cotovelo, quadril, joelho, pescoço),
+    respiração, balanço, piscada, olhar, sobrancelha por expressão, boca por
+    visema, violão preso ao corpo e ações do contrato do F4.
+  - `boca.ts`: gera os visemas a partir de `audio/palavras.json` (sem arquivo
+    extra e sem aleatório).
+  - `diretor.ts`: escolhe cena, marca no chão, ação, olhar e câmera por tempo.
+    Tomadas: `geral`, `duplo-medio`, `close`, `sobre-o-ombro`, `plongee`,
+    `contra-plongee`, `inserto`, com push-in e deriva leve.
+  - `palcos/barBeto.tsx`: bar com piso, parede, balcão, banquetas, prateleira,
+    garrafas, luminária que balança e luz quente; marcas `esq`, `dir`, `centro`,
+    `balcao`, `porta`.
+  - `index.tsx`: 3D contínuo, vinheta, HUD (dia, caixa, bares) e legenda.
+- `Sistema/motor/src/nucleo/tiposNovelinha.ts`: contrato dos dados 3D.
+- Carregador: pasta com `episodio.json` + `cenas3d.json` entra no estilo
+  `novelinha` automaticamente. O motor 2D e os episódios 1 a 5 não mudam.
+- Scripts novos:
+  - `scripts/piloto-3d.mjs`: monta a pasta do piloto a partir de um episódio
+    (corta falas, palavras, voz e gera `elenco.json`).
+  - `scripts/conferir-enquadramento.mjs`: projeta cabeça, olhos e pés de cada
+    personagem no quadro e avisa o que saiu fora ou encostou no HUD/legenda.
+    Serve para conferir câmera sem abrir imagem.
+  - `scripts/trecho.mjs`: renderiza só um pedaço do vídeo (ex.: 3 s) para ver o
+    movimento sem esperar o vídeo inteiro.
+
+### Piloto
+
+`Meus Videos/_testes/piloto-3d/`: falas `l01` a `l05` do Dia 5 (19,8 s), com
+Cleitinho e Arnaldo no bar do Beto. Sete cenas, seis tomadas diferentes.
+O áudio é o `voz.mp3` atual do Dia 5; o `l02` ainda diz R$ 1.421 com o caixa em
+R$ 921 (erro conhecido, o F3 refaz a voz).
+
+**Conferido numericamente** (sem olho humano): quadros renderizados em 1080x1920,
+rosto e ombros no lugar, pele e camisa com a cor certa sob a luz do bar, HUD em
+9-17% e legenda em 84% sem cobrir olhos nem pés.
+
+**Movimento medido quadro a quadro** (diferença de luminância entre quadros
+vizinhos, a média do quadro): depois do primeiro render quase todo o inserto do
+bar estava congelado (0,05), o resto entre 0,2 e 0,9. Causa: a câmera de inserto
+andava 6 cm em 2,7 s, invisível. Correção: inserto do bar entra de 2,3 m e
+empurra até o balcão em 3,2 s, mais luminária que balança e restinho de vida nas
+poses (dedo que pontua, mãos contando dinheiro, braços cruzados respirando).
+Agora todos os segundos do piloto têm movimento (0,16 a 0,94) e só 37 quadros
+em 612 ficam abaixo de 0,12.
+
+**Medido:** 7 quadros de conferência em 0,35 de escala em 84,5 s (primeira vez,
+inclui empacotar o motor). Vídeo completo de 20,4 s em 104 s (1,6 min) na
+primeira tentativa com o motor já empacotado. Extrapolando, um episódio de 55 s
+fica perto de 5 min de render.
+
+**Pendente**
+- Aprovação do Clayton vendo o MP4 (movimento, boca, pés, câmera).
+- Se aprovado: palcos `bar-arnaldo`, `palco`, `rua`; olhar automático nos
+  episódios; portar HUD da caixinha e o voto A/B; medir render de 55 s.
+- `LICENCAS-3D.md`: nada a preencher enquanto o corpo for procedural.
 
 ## Comandos novos
 
@@ -87,4 +151,14 @@ Este arquivo é o diário: o que foi feito, o que foi confirmado no código e o 
 node Sistema/motor-2d/scripts/caixa.mjs saldo 5
 node Sistema/motor-2d/scripts/caixa.mjs validar
 node Sistema/motor-2d/scripts/caixa.mjs aplicar 6
+```
+
+No motor novo (rodar de dentro de `Sistema/motor`):
+
+```
+node scripts/piloto-3d.mjs ep05-dia5 _testes/piloto-3d 19.8
+node scripts/conferir-enquadramento.mjs _testes/piloto-3d
+node scripts/trecho.mjs _testes/piloto-3d 171 252 0.5
+node scripts/quadros.mjs _testes/piloto-3d 60 280 450
+node scripts/renderizar.mjs _testes/piloto-3d
 ```

@@ -1,0 +1,70 @@
+{
+  "cenas": [
+    {
+      "de": "l01",
+      "palco": "bar-beto",
+      "tomada": "geral",
+      "camera": { "move": "push-in", "dur": 2.7 },
+      "elenco": {
+        "cleitinho": { "marca": "esq", "acao": "falando", "expressao": "preocupado", "olhar": "arnaldo" },
+        "arnaldo": { "marca": "dir", "acao": "cruzar-bracos", "expressao": "esnobe", "olhar": "cleitinho" }
+      }
+    },
+    {
+      "de": "l01+2.7",
+      "palco": "bar-beto",
+      "tomada": "sobre-o-ombro",
+      "elenco": {
+        "cleitinho": { "marca": "esq", "acao": "apontar", "expressao": "preocupado", "olhar": "arnaldo" },
+        "arnaldo": { "marca": "dir", "acao": "cruzar-bracos", "expressao": "esnobe", "olhar": "cleitinho" }
+      }
+    },
+    {
+      "de": "l02",
+      "palco": "bar-beto",
+      "tomada": "inserto",
+      "foco": "bar",
+      "elenco": {
+        "cleitinho": { "marca": "esq", "acao": "parado", "expressao": "neutro", "olhar": "arnaldo" },
+        "arnaldo": { "marca": "dir", "acao": "cruzar-bracos", "expressao": "esnobe", "olhar": "cleitinho" }
+      }
+    },
+    {
+      "de": "l02+2.7",
+      "palco": "bar-beto",
+      "tomada": "duplo-medio",
+      "elenco": {
+        "cleitinho": { "marca": "esq", "acao": "susto", "expressao": "surpreso", "olhar": "arnaldo" },
+        "arnaldo": { "marca": "dir", "acao": "dar-de-ombros", "expressao": "esnobe", "olhar": "cleitinho" }
+      }
+    },
+    {
+      "de": "l03",
+      "palco": "bar-beto",
+      "tomada": "geral",
+      "camera": { "move": "push-in", "dur": 3.7 },
+      "elenco": {
+        "cleitinho": { "marca": "esq", "acao": "parado", "expressao": "preocupado", "olhar": "arnaldo" },
+        "arnaldo": { "marca": "dir", "acao": "contar-dinheiro", "expressao": "confiante", "olhar": "cleitinho" }
+      }
+    },
+    {
+      "de": "l04",
+      "palco": "bar-beto",
+      "tomada": "contra-plongee",
+      "elenco": {
+        "cleitinho": { "marca": "esq", "acao": "parado", "expressao": "preocupado", "olhar": "arnaldo" },
+        "arnaldo": { "marca": "dir", "acao": "falando", "expressao": "bravo", "olhar": "cleitinho" }
+      }
+    },
+    {
+      "de": "l05",
+      "palco": "bar-beto",
+      "tomada": "close",
+      "elenco": {
+        "cleitinho": { "marca": "esq", "acao": "falando", "expressao": "confiante", "olhar": "arnaldo" },
+        "arnaldo": { "marca": "dir", "acao": "cruzar-bracos", "expressao": "esnobe", "olhar": "cleitinho" }
+      }
+    }
+  ]
+}

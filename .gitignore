@@ -22,3 +22,9 @@ renders/
 **/audio/falas/
 Meus Videos/**/saida/trecho*.mp4
 Meus Videos/**/saida/*.tmp
+
+# Testes do motor novo: ficam no computador, não incham o repositório.
+Meus Videos/_testes/**/review/
+Meus Videos/_testes/**/*.mp4
+Meus Videos/_testes/**/*.mp3
+Meus Videos/_testes/**/*.png
