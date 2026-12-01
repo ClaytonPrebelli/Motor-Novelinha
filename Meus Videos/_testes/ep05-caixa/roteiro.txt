@@ -1,0 +1,16 @@
+# Perrengues do Cleitinho, Dia 5: A aposta do Arnaldo. Uma fala por linha, "quem: texto".
+# quem = narrador ou id do personagem (arquivo em Minha Serie/personagens/<id>.json)
+cleitinho: Eu apostei com você, Arnaldo. Se o Beto pagasse, o bar ficava com ele e eu ficava livre.
+narrador: Ontem vocês votaram no evento com portaria. Caixa em mil quatrocentos e vinte e um.
+narrador: A dívida do Beto era mil reais. O conserto da mesa custava trezentos.
+arnaldo: Espero só até sábado. Se não pagar, eu tomo o bar.
+cleitinho: O Beto vai pagar. Pode confiar.
+narrador: O evento rolou no sábado e a casa lotou.
+beto: Faturamos dois mil e duzentos. Toma trezentos da mesa, seu cachê e mais duzentos.
+beto: Agora eu pago a dívida e fico em dia.
+arnaldo: Eu voltei atrás. Já aluguei o espaço pra outra banda.
+arnaldo: Quer tocar aqui? Assina exclusividade. Se não, vocês dois saem.
+narrador: Agora você escolhe o rumo do Cleitinho.
+narrador: A: assinar com o Arnaldo. Sábado garantido, mas sem liberdade.
+narrador: B: denunciar o Arnaldo e ficar com o Beto. Pode dar briga e sobrar nenhum palco.
+cleitinho: Comenta A ou B e me ajuda a sair dessa.

@@ -1,0 +1,76 @@
+{
+  "moeda": "R$",
+  "atualizado": "2026-12-01",
+  "animacao": 1.2,
+  "observacao": "Saldo é sempre calculado, nunca digitado. Caixinha entra na abertura do episódio seguinte. História com fala entra no HUD no instante daquela fala.",
+  "lancamentos": [
+    {
+      "id": "cx-d1",
+      "dia": 1,
+      "tipo": "caixinha",
+      "descricao": "Dia 1: 13 curtidas, 17 comentários, 3 salvamentos, 7 compartilhamentos",
+      "valor": 132.0,
+      "fonte": "Meus Videos/ep01-dia1/EPISODIO.md"
+    },
+    {
+      "id": "h-d2-cache",
+      "dia": 2,
+      "tipo": "historia",
+      "descricao": "cachê do Seu Beto no show avulso",
+      "valor": 300.0,
+      "fala": "l06",
+      "fonte": "Meus Videos/ep02-dia2/roteiro.txt"
+    },
+    {
+      "id": "cx-d2",
+      "dia": 2,
+      "tipo": "caixinha",
+      "descricao": "Dia 2: 14 curtidas, 14 comentários, 6 salvamentos, 2 compartilhamentos",
+      "valor": 92.0,
+      "fonte": "Meus Videos/ep03-dia3/EPISODIO.md"
+    },
+    {
+      "id": "h-d3-cabo",
+      "dia": 3,
+      "tipo": "historia",
+      "descricao": "cabo novo do violão",
+      "valor": -70.0,
+      "fala": "l03",
+      "fonte": "Meus Videos/ep03-dia3/roteiro.txt"
+    },
+    {
+      "id": "h-d3-cache",
+      "dia": 3,
+      "tipo": "historia",
+      "descricao": "cachê do Seu Arnaldo no sábado",
+      "valor": 300.0,
+      "fala": "l06",
+      "fonte": "Meus Videos/ep03-dia3/roteiro.txt"
+    },
+    {
+      "id": "cx-d3",
+      "dia": 3,
+      "tipo": "caixinha",
+      "descricao": "Dia 3: 16 curtidas, 11 comentários, 5 salvamentos, 2 compartilhamentos",
+      "valor": 83.0,
+      "fonte": "Meus Videos/ep04-dia4/EPISODIO.md"
+    },
+    {
+      "id": "cx-d4",
+      "dia": 4,
+      "tipo": "caixinha",
+      "descricao": "Dia 4: 11 curtidas, 9 comentários, 5 salvamentos, 3 compartilhamentos",
+      "valor": 84.0,
+      "fonte": "Meus Videos/ep05-dia5/EPISODIO.md"
+    },
+    {
+      "id": "h-d5-evento",
+      "dia": 5,
+      "tipo": "historia",
+      "descricao": "cachê do Beto no evento mais R$ 200 de extra",
+      "valor": 500.0,
+      "fala": "l07",
+      "fonte": "Meus Videos/ep05-dia5/roteiro.txt"
+    }
+  ]
+}

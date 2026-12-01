@@ -1,0 +1,104 @@
+{
+ "duracao": 51.13,
+ "origem": "gravação do aluno; tempos: Whisper (140 de 158 palavras ouvidas; o resto entre as vizinhas)",
+ "falas": [
+  {
+   "id": "l01",
+   "quem": "cleitinho",
+   "texto": "Eu apostei com você, Arnaldo. Se o Beto pagasse, o bar ficava com ele e eu ficava livre.",
+   "t0": 0,
+   "t1": 5.38
+  },
+  {
+   "id": "l02",
+   "quem": "narrador",
+   "texto": "Ontem vocês votaram no evento com portaria. Caixa em mil quatrocentos e vinte e um.",
+   "t0": 5.7,
+   "t1": 10.15
+  },
+  {
+   "id": "l03",
+   "quem": "narrador",
+   "texto": "A dívida do Beto era mil reais. O conserto da mesa custava trezentos.",
+   "t0": 10.24,
+   "t1": 13.99
+  },
+  {
+   "id": "l04",
+   "quem": "arnaldo",
+   "texto": "Espero só até sábado. Se não pagar, eu tomo o bar.",
+   "t0": 14.3,
+   "t1": 17.48
+  },
+  {
+   "id": "l05",
+   "quem": "cleitinho",
+   "texto": "O Beto vai pagar. Pode confiar.",
+   "t0": 17.66,
+   "t1": 19.64
+  },
+  {
+   "id": "l06",
+   "quem": "narrador",
+   "texto": "O evento rolou no sábado e a casa lotou.",
+   "t0": 19.88,
+   "t1": 22
+  },
+  {
+   "id": "l07",
+   "quem": "beto",
+   "texto": "Faturamos dois mil e duzentos. Toma trezentos da mesa, seu cachê e mais duzentos.",
+   "t0": 22.18,
+   "t1": 27.09
+  },
+  {
+   "id": "l08",
+   "quem": "beto",
+   "texto": "Agora eu pago a dívida e fico em dia.",
+   "t0": 27.38,
+   "t1": 29.4
+  },
+  {
+   "id": "l09",
+   "quem": "arnaldo",
+   "texto": "Eu voltei atrás. Já aluguei o espaço pra outra banda.",
+   "t0": 29.4,
+   "t1": 32.34
+  },
+  {
+   "id": "l10",
+   "quem": "arnaldo",
+   "texto": "Quer tocar aqui? Assina exclusividade. Se não, vocês dois saem.",
+   "t0": 32.76,
+   "t1": 36.78
+  },
+  {
+   "id": "l11",
+   "quem": "narrador",
+   "texto": "Agora você escolhe o rumo do Cleitinho.",
+   "t0": 36.92,
+   "t1": 38.76
+  },
+  {
+   "id": "l12",
+   "quem": "narrador",
+   "texto": "A: assinar com o Arnaldo. Sábado garantido, mas sem liberdade.",
+   "t0": 39.18,
+   "t1": 42.74
+  },
+  {
+   "id": "l13",
+   "quem": "narrador",
+   "texto": "B: denunciar o Arnaldo e ficar com o Beto. Pode dar briga e sobrar nenhum palco.",
+   "t0": 43.08,
+   "t1": 47.88
+  },
+  {
+   "id": "l14",
+   "quem": "cleitinho",
+   "texto": "Comenta A ou B e me ajuda a sair dessa.",
+   "t0": 48,
+   "t1": 50.76
+  }
+ ]
+}

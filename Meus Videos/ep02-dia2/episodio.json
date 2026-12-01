@@ -20,5 +20,16 @@
     ["moedas", "l02+0.3", 0.7],
     ["moedas", "l06+0.4", 0.8],
     ["pop", "l08", 0.8]
-  ]
+  ],
+  "caixaPorFala": {
+    "inicial": 132,
+    "animacao": 1.2,
+    "eventos": [
+      {
+        "fala": "l06",
+        "soma": 300,
+        "descricao": "cachê do Seu Beto no show avulso"
+      }
+    ]
+  }
 }

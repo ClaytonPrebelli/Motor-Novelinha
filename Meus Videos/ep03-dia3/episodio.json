@@ -2,7 +2,7 @@
   "dia": 3,
   "estilo": "cleitinho-suave",
   "titulo": "Os dois contratos",
-  "caixaAnterior": 454,
+  "caixaAnterior": 524,
   "caixa": 754,
   "progresso": 0,
   "personagens": ["cleitinho", "beto", "arnaldo"],
@@ -23,5 +23,21 @@
     ["moedas", "l03+0.3", 0.7],
     ["moedas", "l06", 0.7],
     ["pop", "l10", 0.9]
-  ]
+  ],
+  "caixaPorFala": {
+    "inicial": 524,
+    "animacao": 1.2,
+    "eventos": [
+      {
+        "fala": "l03",
+        "soma": -70,
+        "descricao": "cabo novo do violão"
+      },
+      {
+        "fala": "l06",
+        "soma": 300,
+        "descricao": "cachê do Seu Arnaldo no sábado"
+      }
+    ]
+  }
 }

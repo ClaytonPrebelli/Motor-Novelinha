@@ -27,10 +27,7 @@ M.novoCenario('bar-beto', (g, o = {}) => {
   if (o.noite) M.escurece(g, 0.22);
 });
 
-const caixaNoTempo = (t) => (t < F.l07.t0 ? 921 : M.lerp(921, 1421, Math.min(1, (t - F.l07.t0) / 1.2)));
-
 episodio({
-  hud: (t) => ({ caixa: caixaNoTempo(t), progresso: 10 }),
   cenas: [
     cena('l01', (g, t) => {
       const a = F.l01.t0;

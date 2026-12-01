@@ -2,7 +2,7 @@
   "dia": 5,
   "estilo": "cleitinho-suave",
   "titulo": "A aposta do Arnaldo",
-  "caixaAnterior": 837,
+  "caixaAnterior": 921,
   "caixa": 1421,
   "progresso": 10,
   "personagens": ["cleitinho", "beto", "arnaldo"],
@@ -24,5 +24,16 @@
     ["moedas", "l09+0.4", 0.85],
     ["queda", "l11+0.4", 0.85],
     ["pop", "l14", 0.9]
-  ]
+  ],
+  "caixaPorFala": {
+    "inicial": 921,
+    "animacao": 1.2,
+    "eventos": [
+      {
+        "fala": "l07",
+        "soma": 500,
+        "descricao": "cachê do Beto no evento mais R$ 200 de extra"
+      }
+    ]
+  }
 }

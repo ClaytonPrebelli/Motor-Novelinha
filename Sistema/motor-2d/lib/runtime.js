@@ -59,6 +59,21 @@
       mostrarCaixa: h.mostrarCaixa, mostrarPrazo: h.mostrarPrazo, mostrarBarra: h.mostrarBarra, y: h.y,
       alerta: false, mostrar: h.mostrar !== false && M.ESTILO.hud !== 'nenhum' && M.ehSerie(),
     };
+    // caixaPorFala: dinheiro só entra no HUD quando o evento acontece naquela fala.
+    // Vem de "caixa.mjs aplicar" (Minha Serie/caixa.json). Sem ele, o HUD continua no número fixo.
+    const cp = e.caixaPorFala;
+    if (cp && cp.inicial !== undefined) {
+      let caixa = Number(cp.inicial) || 0;
+      const dur = Math.max(0, Number(cp.animacao) || 0);
+      for (const ev of cp.eventos || []) {
+        const f = M.F_ && M.F_[ev.fala];
+        const quando = f ? f.t0 : Number(ev.em);
+        const soma = Number(ev.soma) || 0;
+        if (!Number.isFinite(quando)) continue;
+        if (t >= quando) caixa += dur > 0 ? soma * Math.min(1, (t - quando) / dur) : soma;
+      }
+      base.caixa = Math.round((caixa + Number.EPSILON) * 100) / 100;
+    }
     return { ...base, ...(e.hud || {}), ...(DEF.hud ? DEF.hud(t) || {} : {}) };
   }
 
@@ -205,6 +220,7 @@
       }
       const cv = document.getElementById('c'), g = cv.getContext('2d');
       window.renderFrame = (t) => desenhar(g, t);
+      window.estadoHud = (t) => estadoHud(t);
       window.renderCapa = () => { g.save(); g.clearRect(0, 0, W, H); (DEF.capa || capaPadrao)(g); g.restore(); };
       window.renderLook = (tipo, nome) => renderLook(g, tipo, nome);
       // folha de contato: n quadros em grade, cada um com o tempo escrito
