@@ -20,6 +20,18 @@ const { serie, personagens, estilos } = lerSerie(MINHA_SERIE);
 if (!serie.configurada) console.log('Aviso: a série ainda não foi configurada (SERIE.md). Peça ao Claude: quero criar minha série.');
 const prota = serie.protagonista && personagens[serie.protagonista] ? serie.protagonista : Object.keys(personagens)[0];
 const dia = +(a.dia || 1), A = String(a.a || 'OPCAO A').toUpperCase(), B = String(a.b || 'OPCAO B').toUpperCase();
+
+// O caixa vem do livro-caixa da série, nunca de número digitado no comando.
+const livroArq = path.join(MINHA_SERIE, 'caixa.json');
+let livro = null;
+if (fs.existsSync(livroArq)) {
+  try { livro = JSON.parse(fs.readFileSync(livroArq, 'utf8')); } catch (e) { erro(`Minha Serie/caixa.json tem um erro: ${e.message}`); }
+}
+const L = livro && Array.isArray(livro.lancamentos) ? livro.lancamentos : null;
+const soma = (filtro) => Math.round(L.filter(filtro).reduce((s, x) => s + (Number(x.valor) || 0), 0) * 100) / 100;
+const abertura = L ? soma((x) => x.dia < dia) : +(a.caixa || serie.caixaInicial || 0);
+const fechamento = L ? soma((x) => x.dia < dia || (x.dia === dia && x.tipo !== 'caixinha')) : abertura;
+if (L && a.caixa !== undefined && Number(a.caixa) !== abertura) console.log(`Aviso: --caixa ${a.caixa} ignorado. O livro-caixa manda: abertura do Dia ${dia} é ${abertura}.`);
 fs.mkdirSync(path.join(pasta, 'audio'), { recursive: true });
 
 fs.writeFileSync(path.join(pasta, 'roteiro.txt'), `# ${serie.nome}, Dia ${dia}. Uma fala por linha, "quem: texto" (quem = narrador ou id do personagem).
@@ -31,10 +43,11 @@ narrador: Como fica no Dia ${dia + 1}?
 narrador: ${A}: (o que acontece se escolher ${A}).
 narrador: ${B}: (o que acontece se escolher ${B}).
 narrador: Comenta ${A.toLowerCase()} ou ${B.toLowerCase()}!
+narrador: O dinheiro da série é fictício. É só placar de apoio.
 `, 'utf8');
 
 fs.writeFileSync(path.join(pasta, 'episodio.json'), JSON.stringify({
-  dia, titulo: '', caixaAnterior: +(a.caixa || serie.caixaInicial || 0), caixa: +(a.caixa || serie.caixaInicial || 0),
+  dia, titulo: '', caixaAnterior: abertura, caixa: fechamento,
   voto: { a: A, b: B }, trilha: true,
   sons: [['pop', 0.2, 0.8], ['whoosh', 'l02', 0.6], ['moedas', 'l03+0.3', 0.7], ['pop', 'l08', 0.9]],
 }, null, 2), 'utf8');
@@ -125,7 +138,17 @@ fs.writeFileSync(path.join(pasta, 'EPISODIO.md'), `# ${serie.nome}, Dia ${dia}
 | Campo | Valor |
 |---|---|
 | Voto do dia | ${A} ou ${B} |
-| Caixa (fictício) | ${serie.moeda || 'R$'} ${(+(a.caixa || 0)).toFixed(2).replace('.', ',')} |
+| Caixa (fictício) | ${serie.moeda || 'R$'} ${new Intl.NumberFormat('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(fechamento)} |
+
+## Ficha A/B
+
+| | A: ${A} | B: ${B} |
+|---|---|---|
+| Ganha | (o que ${personagens[prota]?.nome || 'o protagonista'} ganha) | (o que ele ganha) |
+| Perde | (o que ele perde) | (o que ele perde) |
+| Risco escondido | (o que pode dar errado depois) | (o que pode dar errado depois) |
+
+As duas opções precisam ter custo. Se uma for claramente melhor, reescreva.
 
 ## Paradas de aprovação
 - [ ] 1. Roteiro aprovado (roteiro.txt)

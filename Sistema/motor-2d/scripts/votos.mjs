@@ -19,6 +19,16 @@ const pasta = pastaEpisodio(a._[0]);
 const { serie } = lerSerie(pastaSerie(pasta));
 const ep = lerJson(path.join(pasta, 'episodio.json'), {});
 const dir = path.join(pasta, 'votos'); fs.mkdirSync(dir, { recursive: true });
+
+// Livro-caixa da série (Minha Serie/caixa.json). Quando existe, ele manda no saldo:
+// o caixa do dia N é o fechamento do dia N, e a caixinha contada agora entra como lançamento do dia N.
+const livroArq = path.join(pastaSerie(pasta), 'caixa.json');
+const livro = fs.existsSync(livroArq) ? lerJson(livroArq, null) : null;
+const L = livro && Array.isArray(livro.lancamentos) ? livro.lancamentos : null;
+const arred = (v) => Math.round((v + Number.EPSILON) * 100) / 100;
+const soma = (f) => L.filter(f).reduce((s, x) => s + (Number(x.valor) || 0), 0);
+const fechamento = (d) => arred(soma((x) => x.dia < d || (x.dia === d && x.tipo !== 'caixinha')));
+const abertura = (d) => arred(soma((x) => x.dia < d));
 if (!ep.voto || !ep.voto.a || !ep.voto.b) erro('O episodio.json não tem o voto do dia ("voto": {"a": "...", "b": "..."}).');
 const norm = (s) => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const A = ep.voto.a, B = ep.voto.b;
@@ -118,7 +128,10 @@ const metManual = {};
 const fonteMet = a.metricas ? String(a.metricas) : fs.existsSync(path.join(dir, 'metricas.txt')) ? fs.readFileSync(path.join(dir, 'metricas.txt'), 'utf8') : '';
 for (const p of fonteMet.split(/[,\n]/)) { const m = /^\s*([a-zçãé]+)\s*=\s*(-?\d+)/i.exec(p); if (m) metManual[norm(m[1])] = +m[2]; }
 const met = { ...metApi, ...metManual };
-const anterior = ep.caixa ?? ep.caixaAnterior ?? serie.caixaInicial ?? 0;
+const anterior = L ? fechamento(ep.dia || 0) : (ep.caixa ?? ep.caixaAnterior ?? serie.caixaInicial ?? 0);
+if (L && ep.caixa !== undefined && Math.abs(Number(ep.caixa) - anterior) > 0.009) {
+  avisosApi.push(`O episodio.json fecha em ${ep.caixa} e o livro-caixa diz ${anterior}. O livro manda. Rode: caixa.mjs aplicar ${ep.dia}.`);
+}
 const linhasEx = [];
 for (const it of serie.placar || []) {
   const q = met[norm(it.acao)]; if (q === undefined) continue;
@@ -126,6 +139,24 @@ for (const it of serie.placar || []) {
 }
 const total = +(anterior + linhasEx.reduce((s, l) => s + l.subtotal, 0)).toFixed(2);
 const dinheiro = (v) => `${serie.moeda || 'R$'} ${v.toFixed(2).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, '.')}`;
+
+// A caixinha entra no livro como lançamento do próprio dia. A abertura do episódio seguinte soma tudo.
+if (L) {
+  const valorCaixinha = arred(total - anterior);
+  const nomeMetrica = { seguiu: 'seguidores novos', curtiu: 'curtidas', comentou: 'comentários', salvou: 'salvamentos', compartilhou: 'compartilhamentos' };
+  const descricao = `Dia ${ep.dia || '?'}: ${linhasEx.map((l) => {
+    const nome = nomeMetrica[l.acao] || String(l.rotulo || l.acao).toLowerCase();
+    return `${l.quantidade} ${nome}`;
+  }).join(', ') || 'sem métrica'}`;
+  const item = { id: `cx-d${ep.dia}`, dia: ep.dia || 0, tipo: 'caixinha', descricao, valor: valorCaixinha, fonte: `${relKit(pasta)}/votos/resultado.json` };
+  const i = L.findIndex((x) => x.dia === ep.dia && x.tipo === 'caixinha');
+  if (i >= 0) L[i] = { ...L[i], ...item }; else L.push(item);
+  L.sort((p, q) => p.dia - q.dia);
+  livro.lancamentos = L;
+  livro.atualizado = new Date().toISOString().slice(0, 10);
+  fs.writeFileSync(livroArq, JSON.stringify(livro, null, 2) + '\n', 'utf8');
+  console.log(`Livro-caixa: Dia ${ep.dia}, caixinha +${dinheiro(valorCaixinha)}.`);
+}
 const agora = new Date();
 const quando = agora.toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo' }) + ' (Brasília)';
 
@@ -135,7 +166,9 @@ const res = {
   avisos: avisosApi, metricasApi: detalhesApi,
   voto: { a: { nome: A, votos: votos.a, contas: contas.a.size }, b: { nome: B, votos: votos.b, contas: contas.b.size }, comAsDuas: ambos, vencedor: venc },
   extrato: { anterior, linhas: linhasEx, total, metricas: met },
-  proximoEpisodio: { dia: (ep.dia || 0) + 1, caixaAnterior: anterior, caixa: total },
+  proximoEpisodio: L
+    ? { dia: (ep.dia || 0) + 1, caixaAnterior: anterior, caixa: abertura((ep.dia || 0) + 1) }
+    : { dia: (ep.dia || 0) + 1, caixaAnterior: anterior, caixa: total },
 };
 fs.writeFileSync(path.join(dir, 'resultado.json'), JSON.stringify(res, null, 2));
 const pct = (v) => (totV ? Math.round(100 * v / totV) : 0);
@@ -151,7 +184,8 @@ Contado em ${quando}, fonte dos comentários: ${res.fonte}.
 Comentários com as duas opções (não contam): ${ambos}.
 **Vencedor: ${venc || 'empate (você decide o desempate e conta no episódio)'}**
 
-## Extrato do Dia ${(ep.dia || 0) + 1} (dinheiro fictício)
+## Caixinha do Dia ${ep.dia || '?'} (dinheiro fictício)
+Entra na abertura do Dia ${(ep.dia || 0) + 1}. Caixa de ontem já com tudo do dia: ${dinheiro(anterior)}.
 | Item | Qtd | Vale | Soma |
 |---|---:|---:|---:|
 | Caixa de ontem | | | ${dinheiro(anterior)} |

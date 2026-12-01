@@ -37,9 +37,37 @@ Este arquivo é o diário: o que foi feito, o que foi confirmado no código e o 
 - Atualizar `.claude/skills/desenho-episodio` e `desenho-votos` para ler `BIBLIA.md` e `caixa.json` (entra junto com a F2).
 - Decidir com o Clayton se os episódios 1 a 5 serão re-renderizados com o HUD corrigido. Os MP4 atuais ficam como estão.
 
-## F2: roteiro e ganchos (em andamento)
+## F2: roteiro e ganchos (concluída em 01/12/2026)
 
-(A preencher.)
+**Criado**
+- `Sistema/motor-2d/scripts/lint-roteiro.mjs`: confere o roteiro antes da parada 1. Regras: gancho (recap ou
+  valor de dinheiro na primeira fala), narrador acima de 35%, fala com mais de 14 palavras, número de dinheiro
+  recitado pelo narrador, **dinheiro dito antes da cena que justifica**, `caixaAnterior`/`caixa` divergentes do
+  livro, estimativa de duração fora de 35 a 55 s, palavra estranha, fio da bíblia parado, ficha A/B faltando,
+  voto de ontem sem consequência, "Comenta ... ou ..." e aviso de dinheiro fictício.
+
+**Alterado**
+- `novo-episodio.mjs`: o caixa vem de `caixa.json` (`--caixa` é ignorado com aviso). O `EPISODIO.md` nasce com a
+  **ficha A/B** (Ganha, Perde, Risco escondido). O roteiro de exemplo já termina com "Comenta ... ou ..." e a
+  linha do dinheiro fictício.
+- `votos.mjs`: lê o saldo do livro, grava a caixinha como lançamento do dia (atualiza se rodar de novo, não
+  duplica) e monta `proximoEpisodio` a partir da abertura do dia seguinte. Sem `caixa.json` (Exemplos), continua
+  como antes.
+- `.claude/skills/desenho-episodio/SKILL.md`: passo 0 obrigatório (SERIE, BIBLIA, caixa), ficha A/B no passo 1,
+  regra do dinheiro por fala no roteiro, `lint-roteiro` antes da parada 1, HUD não se mexe na mão. SKILL.md
+  atualizada.
+- `.claude/skills/desenho-votos/SKILL.md`: a caixinha vai para o livro, bíblia atualizada depois de contar.
+
+**Conferido**
+- `lint-roteiro --todos`: achou o erro real do Dia 5 (l02 diz R$ 1.421 com o caixa em R$ 921) e o "dissim" do
+  Dia 1. Dias 2, 3 e 4 passam limpos. Episódio já renderizado só é cobrado no caixa, para não dar conselho em
+  vídeo publicado.
+- `votos.mjs` num episódio de teste: caixinha de R$ 84 entrou como `cx-d5`, abertura do Dia 6 foi para
+  R$ 1.505 e o `caixa.json` foi restaurado depois do teste.
+- `novo-episodio.mjs --dia 6` nasce com abertura R$ 1.421 e a ficha A/B preenchível.
+
+**Pendente da F2**
+- Decidir se o Dia 6 será o primeiro episódio feito pela rotina nova (é o teste de verdade).
 
 ## F3: voz ElevenLabs (pendente)
 

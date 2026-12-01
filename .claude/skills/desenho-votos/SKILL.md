@@ -36,7 +36,14 @@ quem comentou, o resultado mostra também as contas diferentes (mais justo que s
 
 ## 4. Mostrar e usar
 - Mostre ao aluno: vencedor, porcentagem, caixa de ontem e caixa novo. Empate: ele decide e o episódio conta.
-- O próximo episódio usa `proximoEpisodio` do `resultado.json` (`caixaAnterior`, `caixa`) no `episodio.json`,
-  e `M.extrato` e `M.placarVoto` no `cenas.js` para mostrar os números na tela.
+- O script já grava a caixinha no livro-caixa (`Minha Serie/caixa.json`) como lançamento do dia do episódio.
+  Se rodar de novo com métrica corrigida, ele **atualiza** o mesmo lançamento, não duplica.
+- Confira: `node Sistema/motor-2d/scripts/caixa.mjs saldo <dia>` e `caixa.mjs abertura <dia+1>`.
+- Atualize a **bíblia** (`Minha Serie/BIBLIA.md`): linha do tempo do dia (voto, resultado, caixa) e fios fechados.
+  A caixinha entra na abertura do episódio seguinte, nunca no meio do episódio que já foi publicado.
+- O próximo episódio (`novo-episodio.mjs ... --dia <dia+1>`) pega a abertura do livro sozinho.
+  Para o HUD do próximo episódio subir na hora certa, rode `caixa.mjs aplicar <dia+1>` depois de escrever o roteiro.
+- No `cenas.js`, `M.extrato` e `M.placarVoto` mostram os números na tela. O cartão do extrato do dia anterior
+  pode citar a caixinha; dinheiro de história só aparece na cena que justifica.
 - No vídeo, nunca mostre o arroba de quem comentou sem autorização: use nome inventado.
 - O dinheiro é fictício: repita isso na legenda do post.
