@@ -20,7 +20,8 @@ Mudou uma fala? Rodar de novo refaz só as falas que mudaram.
 1. O aluno cria a conta e a chave no site da ElevenLabs. **Ele mesmo** cria o arquivo `.env` na pasta do
    Método com a linha `ELEVENLABS_API_KEY=...` (você pode criar o arquivo vazio e abrir para ele colar).
    Nunca peça a chave no chat e nunca escreva a chave em outro arquivo.
-2. Ids das vozes em `voz.elevenlabs` (personagens) e `narrador.elevenlabs` (SERIE.md).
+2. Ids das vozes em `voz.elevenlabs` (personagens) e `narrador.elevenlabs` (SERIE.md). Com `"vozMotor": "elevenlabs"` no SERIE.md, o motor já usa a ElevenLabs sem o `--motor`.
+   O `tom` e a `velocidade` do personagem são da voz grátis e não valem na ElevenLabs (ajuste opcional: `voz.elevenlabsTom`, `voz.elevenlabsVelocidade`).
 3. Avise o custo antes: a ElevenLabs cobra por caractere (o script mostra quantos enviou).
 4. `node Sistema/motor-2d/scripts/voz.mjs <ep> --motor elevenlabs` (tempos exatos, vindos da própria ElevenLabs).
 

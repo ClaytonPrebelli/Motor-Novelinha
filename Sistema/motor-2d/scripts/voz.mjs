@@ -152,7 +152,10 @@ if (!['gratis', 'elevenlabs'].includes(motor)) erro('Motor de voz deve ser "grat
 const cfgDe = (f) => {
   const base = f.quem === 'narrador' ? serie.narrador : personagens[f.quem] && personagens[f.quem].voz;
   if (!base) erro(`A fala ${f.id} é de "${f.quem}", mas esse personagem não existe ou não tem voz. Personagens: narrador, ${Object.keys(personagens).join(', ')}`);
-  const c = { gratis: 'pm_alex', tom: 1, velocidade: motor === 'gratis' ? 1.1 : 1.0, ...base, ...((ep.falas || {})[f.id] || {}) };
+  // tom e velocidade do personagem são da voz grátis; na ElevenLabs a voz sai natural
+  // (ajuste opcional: voz.elevenlabsTom e voz.elevenlabsVelocidade, ou por fala no episodio.json)
+  const propria = motor === 'gratis' ? {} : { tom: base.elevenlabsTom ?? 1, velocidade: base.elevenlabsVelocidade ?? 1 };
+  const c = { gratis: 'pm_alex', tom: 1, velocidade: motor === 'gratis' ? 1.1 : 1.0, ...base, ...propria, ...((ep.falas || {})[f.id] || {}) };
   if (motor === 'gratis' && !VOZES_GRATIS.includes(c.gratis)) erro(`Voz grátis "${c.gratis}" não existe. Use: ${VOZES_GRATIS.join(', ')}`);
   return c;
 };
